@@ -12,8 +12,11 @@ Every morning a GitHub Action fetches new prices, saves them, and republishes th
 | `data/review.json` | The full text of the fund review, section by section (Summary, Today, Other risks and the other tabs). |
 | `data/prices.json` | Latest price per fund. The robot updates this; you don't need to touch it. |
 | `data/history.csv` | Every new price is added here, building a price history over time. |
+| `data/returns.json` | YTD and 1-year returns, worked out from history.csv on every run. The site shows these instead of the factsheet figures in funds.json. |
 | `scripts/update_prices.py` | The robot: visits each price page, reads the NAV, saves it. |
+| `scripts/update_returns.py` | Works out each fund's YTD and 1-year return from its daily prices. |
 | `tests/test_parsers.py` | Quick checks that the price readers still understand each site. |
+| `tests/test_returns.py` | Quick checks of the return maths. |
 | `.github/workflows/update.yml` | The schedule: runs the robot every morning and publishes the site. |
 
 ## Put it online (one time, about 10 minutes)
@@ -40,6 +43,7 @@ From then on it updates itself every morning: prices four times a day from 5:40 
 - **A fund's price comes from the wrong page or share class**: edit its `sources` list in `data/funds.json`. Each source is a `parser` (`finanzen`, `ishares` or `vanguard`) and a `url`.
 - **Update a price by hand** (for funds with no public price): edit that fund's entry in `data/prices.json`.
 - **Update the review ratings**: edit the fund in `data/funds.json`.
+- **Returns**: YTD and 1 yr update themselves. Only the 5-year figures (`y5_label`, `y5_pct`, `y5_asof`) and the YTD/1 yr of funds without daily prices (10, 14, 17) need editing by hand in `data/funds.json` when a new factsheet comes out.
 
 Any edit you commit on GitHub republishes the site automatically.
 

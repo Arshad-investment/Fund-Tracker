@@ -75,7 +75,7 @@
 "kind": "meta",
 "runs": [
 {
-"text": "Fund returns mostly to 30 Sep 2026"
+"text": "YTD and 1-yr returns update daily from fund prices; 5-yr from latest factsheets"
 }
 ],
 "in_details": false
@@ -3267,7 +3267,7 @@
 "text": "Returns"
 },
 {
-"text": " are total returns in the share-class currency, net of fees; 5-year figures are annualised. EUR, GBP and JPY classes are shown in those currencies, not USD. Most are to 30 September 2026; some to 31 August or earlier where that was the latest public figure."
+"text": " are in the share-class currency, net of fees. YTD and 1 yr are worked out every day from each fund's own daily prices, so they run to the latest NAV date; for accumulating share classes that is the total return. Funds 10, 14 and 17 have no public daily prices, so they show the latest factsheet figure. 5-year figures are annualised and come from the latest factsheets, mostly to 30 September 2026. EUR, GBP and JPY classes are shown in those currencies, not USD."
 }
 ],
 "ordered": false,
@@ -3283,7 +3283,7 @@
 "text": "(e) estimates"
 },
 {
-"text": " come from published NAVs (gold miners, Japan, iShares Global Government Bond) or from a sister share class adjusted for currency or hedging cost (Schroder Asian Opportunities, Pimco EUR, Vanguard Global Bond EUR YTD). Treat them as roughly ±2 points."
+"text": " now apply only to a few 5-year figures (iShares Global Government Bond, Goldman Sachs Yen, GS Quartix, Schroder Asian Opportunities, Pimco EUR, Vanguard Global Bond) and to the Insight USD year to date. They come from published NAVs, an index or a sister share class adjusted for currency or hedging cost. Treat them as roughly ±2 points."
 }
 ],
 "ordered": false,
