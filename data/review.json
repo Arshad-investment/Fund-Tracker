@@ -64,7 +64,7 @@
 "kind": "meta",
 "runs": [
 {
-"text": "News updated 6 Dec 2026, 6 am Manila (markets to Fri 4 Dec close)"
+"text": "News updated 7 Dec 2026, 6 am Manila (markets to Fri 4 Dec close)"
 }
 ],
 "in_details": false
@@ -300,7 +300,7 @@
 "in_details": false,
 "runs": [
 {
-"text": "Update · Sun 6 Dec 2026, 6 am Manila (covers the weekend and the week ahead)"
+"text": "Update · Mon 7 Dec 2026, 6 am Manila (covers the weekend and the week ahead)"
 }
 ],
 "seq": 21
@@ -311,7 +311,7 @@
 "in_details": false,
 "runs": [
 {
-"text": "A US jet went down near Hormuz and Iran said five tankers caught fire, setting up a tense Monday for oil before the Fed"
+"text": "Iran's tanker attacks spread and the Houthis fired at Saudi Arabia, as a Fed hike looms this week"
 }
 ],
 "seq": 22
@@ -322,7 +322,7 @@
 "in_details": false,
 "runs": [
 {
-"text": "Weekend news centred on the Strait of Hormuz. A US F-16 went down off Oman on Friday; the pilot was rescued and the cause is under investigation, with Iran blaming friendly fire. On Saturday Iran's Revolutionary Guards said five tankers exploded and caught fire in the eastern strait, and that they had seized an unmanned US vessel. Oil could move sharply when trading reopens on Monday. NVIDIA disclosed two weaknesses in its internal controls and now aims to file its quarterly report by 9 Dec (US time). Friday's final figures put the S&P 500 at 7,297.07, about 6.7% below its record. This week brings the Fed decision, Broadcom's results and US inflation. No fund rating changed."
+"text": "Iran's tanker war spread over the weekend. A tanker caught fire south of the strait after a projectile hit it, another burned off the UAE, and Yemen's Houthis fired a missile at a Saudi Red Sea port. On Sunday the CIA chief said the US blockade will cut off all Iranian oil revenue by year-end, which points to a long squeeze rather than a deal. Oil trading reopens this morning with all of this to price in. The week's big test is the Fed: a quarter-point hike on Wednesday (US time) is almost fully expected, so the focus is on how many more it signals for 2027. Broadcom's results and US inflation follow. No fund rating changed."
 }
 ],
 "seq": 23
@@ -357,11 +357,11 @@
 "cells": [
 [
 {
-"text": "Hormuz flared up again.",
+"text": "More tankers hit, and the Houthis joined in.",
 "bold": true
 },
 {
-"text": " A US F-16 went down in the water off Oman, near the strait, on Friday 4 Dec. The pilot was rescued in good condition and US Central Command says the cause is under investigation. A US official told CBS a surface-to-air missile was believed responsible, while early US indications reported by Air & Space Forces Magazine point to friendly fire; Iran's military says another US jet shot it down (Al Jazeera, GSM Global News). On Saturday Iran's Revolutionary Guards navy said five tankers exploded and caught fire in the eastern strait during what it called an illegal ship-to-ship oil transfer, giving no cause or casualty figures (Anadolu). It also said it seized an unmanned US vessel in the strait on Saturday morning (Al Jazeera)."
+"text": " Beyond the five tanker fires Iran reported on Saturday, the UK's maritime agency (UKMTO) said a Panamanian-flagged tanker at anchor in the Gulf of Oman, south of the strait, caught fire after an unknown projectile hit its engine room; security firm Vanguard said three crew were injured. Hours later another tanker caught fire after an attack off the UAE. Yemen's Houthis fired a ballistic missile at a pier at Saudi Arabia's Farasan port in the Red Sea, causing limited damage and no injuries, and Saudi air defences intercepted a Houthi drone aimed at the Riyadh region (The New Arab, Iran International)."
 }
 ],
 [
@@ -414,7 +414,7 @@
 ],
 [
 {
-"text": "These events came after Friday's close, so oil has not yet reacted. A jump on Monday would lift the commodity fund (12) and the UK fund's oil producers (8), and hurt oil importers: Japan (27) and the Asian funds (22, 23). Brent settled at $91.63 on Friday."
+"text": "Attacks now reach beyond the strait itself, which raises the risk premium in oil. A rise when trading reopens would lift the commodity fund (12) and the UK fund's oil producers (8), and hurt oil importers: Japan (27) and the Asian funds (22, 23). Brent last settled at $91.63 on Friday."
 }
 ]
 ],
@@ -427,11 +427,11 @@
 "cells": [
 [
 {
-"text": "A possible deal was floated.",
+"text": "The US signalled a long squeeze, not a deal.",
 "bold": true
 },
 {
-"text": " At the Doha Forum on Saturday, outgoing UN chief António Guterres said the conflict could be settled if Iran reopens the strait in return for US acceptance of Iranian uranium enrichment at civilian levels, under inspection. Iran's foreign minister said Tehran is ready for either war or diplomacy and that the US must decide. President Trump has said he will decide on further action after the start of the year (Khan List)."
+"text": " On Sunday CIA Director John Ratcliffe said Iran would lose all of its oil revenue by year-end, a first in 47 years, as the Iranian oil already outside the US naval blockade runs out by late December. He described President Trump's approach as strategic patience. Bloomberg reported that Iranian crude held on tankers in Southeast Asian waters has fallen to nearly zero. Iran's foreign minister told the UN chief that Tehran cannot be blamed for insecurity in the strait (Iran International)."
 }
 ],
 [
@@ -464,13 +464,13 @@
 "text": " "
 },
 {
-"text": "27",
-"href": "#f27"
+"text": "26",
+"href": "#f26"
 }
 ],
 [
 {
-"text": "No deal is close, but a reopened strait would send oil sharply lower, as during June's brief truce. That would hurt the commodity fund (12) and help bonds (28, 9) by easing inflation."
+"text": "Saturday's talk of a possible deal looks distant. A longer closure keeps oil supported (12, 8) and keeps inflation pressure on the bond funds (28, 9, 26)."
 }
 ]
 ],
@@ -483,11 +483,95 @@
 "cells": [
 [
 {
-"text": "NVIDIA's late filing revealed control weaknesses.",
+"text": "The Fed is set to hike again on Wednesday (US time).",
 "bold": true
 },
 {
-"text": " After Friday's close NVIDIA filed a late-filing notice. It disclosed two material weaknesses: senior management did not set an appropriate tone at the top, and did not report relationships as its policies require. It says no past financial statements were misstated, and earlier conclusions that its controls were effective should no longer be relied on. It is also re-examining certain shipments of controlled chips in Taiwan for export compliance. The new deadline is Wed 9 Dec (US time), which it intends to meet. Its shares traded at about $136.92 after hours, about 1.4% below Friday's close (StockTitan)."
+"text": " CME FedWatch data show a quarter-point rise at the 8–9 Dec meeting is nearly certain, with a small chance of half a point. Core PCE inflation was 3.3% in October. Investors expect the Fed's projections to show about two more hikes in 2027; more would be a hawkish surprise. Chair Kevin Warsh's press conference will be watched closely. A Wells Fargo strategist called the market very fragile (Reuters via Kitco)."
+}
+],
+[
+{
+"text": "28",
+"href": "#f28"
+},
+{
+"text": " "
+},
+{
+"text": "26",
+"href": "#f26"
+},
+{
+"text": " "
+},
+{
+"text": "25",
+"href": "#f25"
+},
+{
+"text": " "
+},
+{
+"text": "9",
+"href": "#f9"
+},
+{
+"text": " "
+},
+{
+"text": "2",
+"href": "#f2"
+},
+{
+"text": " "
+},
+{
+"text": "20",
+"href": "#f20"
+},
+{
+"text": " "
+},
+{
+"text": "21",
+"href": "#f21"
+},
+{
+"text": " "
+},
+{
+"text": "14",
+"href": "#f14"
+},
+{
+"text": " "
+},
+{
+"text": "10",
+"href": "#f10"
+}
+],
+[
+{
+"text": "A hike is already priced, so the 2027 signal matters most. More hikes than expected would hurt the bond funds (28, 26, 25, 9, 20, 21) and real estate (2). Cash and the USD money market fund (10, 14) keep earning more."
+}
+]
+],
+"seq": 27
+},
+{
+"section": "today",
+"kind": "tr",
+"in_details": false,
+"cells": [
+[
+{
+"text": "Broadcom faces an AI test.",
+"bold": true
+},
+{
+"text": " Broadcom reports after the US close on Wed 9 Dec. Morningstar's model has AI chip revenue at just under $22bn for the quarter, more than triple a year earlier. Investors are watching its position in Google's TPU chips, its reliance on a few large AI customers and supply from TSMC (Morningstar)."
 }
 ],
 [
@@ -536,88 +620,11 @@
 {
 "text": "3",
 "href": "#f3"
-},
-{
-"text": " "
-},
-{
-"text": "20",
-"href": "#f20"
-},
-{
-"text": " "
-},
-{
-"text": "21",
-"href": "#f21"
 }
 ],
 [
 {
-"text": "More governance doubt for the most AI-heavy funds (13, 24, 22) and the US and world index funds (6, 19, 4, 3). S&P had already put NVIDIA's AA credit rating on watch, which matters for the corporate bond funds (20, 21)."
-}
-]
-],
-"seq": 27
-},
-{
-"section": "today",
-"kind": "tr",
-"in_details": false,
-"cells": [
-[
-{
-"text": "Friday's final closes.",
-"bold": true
-},
-{
-"text": " The S&P 500 closed at 7,297.07, down 1.5% on the day and almost unchanged on the week. The Nasdaq closed at 24,186.78 (down 2.4%, up 0.2% on the week) and the Dow at 50,760.79 (down 0.8%). Smaller US companies (Russell 2000) rose 0.8% on the week. The S&P 500 is up 6.6% so far in 2026 (AP via Yahoo Finance)."
-}
-],
-[
-{
-"text": "6",
-"href": "#f6"
-},
-{
-"text": " "
-},
-{
-"text": "4",
-"href": "#f4"
-},
-{
-"text": " "
-},
-{
-"text": "3",
-"href": "#f3"
-},
-{
-"text": " "
-},
-{
-"text": "19",
-"href": "#f19"
-},
-{
-"text": " "
-},
-{
-"text": "17",
-"href": "#f17"
-},
-{
-"text": " "
-},
-{
-"text": "18",
-"href": "#f18"
-}
-],
-[
-{
-"text": "The S&P 500 is about 6.7% below its record, past the −5% level and about 3.6% above the −10% level on the Buying a dip tab. Broader, less AI-heavy funds (4, 3, 17, 18) held up better than the AI names."
+"text": "After NVIDIA's governance troubles, a strong Broadcom report would steady the AI-heavy funds (13, 24, 22) and the US and world index funds (6, 19, 4, 3); a weak one would add to the sell-off."
 }
 ]
 ],
@@ -634,7 +641,7 @@
 "bold": true
 },
 {
-"text": " Mon 7 Dec, morning: first oil trading after the weekend's Hormuz events; 10 am: Nasdaq and NYSE Arca begin trading US stocks 23 hours a day. Thu 10 Dec, about 3 am: Fed decision; morning: Broadcom results (after the US close on 9 Dec) and NVIDIA's filing deadline; 9:30 pm: US November CPI (Finviz, Nasdaq). Thu 17 Dec, evening: ECB and Bank of England; 17–18 Dec: Bank of Japan."
+"text": " Mon 7 Dec, morning: first oil trading after the weekend's Hormuz and Red Sea attacks. Thu 10 Dec, about 3 am: Fed decision and Warsh press conference; morning: Broadcom results and NVIDIA's delayed filing deadline (9 Dec, US time); 9:30 pm: US November CPI. Thu 17 Dec, evening: ECB and Bank of England; 17–18 Dec: Bank of Japan."
 }
 ],
 [
@@ -694,7 +701,7 @@
 ],
 [
 {
-"text": "Monday's oil move sets the tone for the commodity fund (12). The Fed, inflation and Broadcom's AI-chip outlook steer the AI-heavy funds (6, 13, 24) and the bond funds (28, 9). A Bank of Japan hike would support the yen funds (11, 27)."
+"text": "Today's oil move sets the tone for the commodity fund (12). The Fed, inflation and Broadcom steer the AI-heavy funds (6, 13, 24) and the bond funds (28, 9). A Bank of Japan hike would support the yen funds (11, 27)."
 }
 ]
 ],
@@ -709,57 +716,29 @@
 "text": "Sources: "
 },
 {
-"text": "Al Jazeera (F-16)",
-"href": "https://www.aljazeera.com/news/2026/12/5/us-f-16-aircraft-downed-near-hormuz-what-happened-and-how"
+"text": "The New Arab (tankers, Houthis)",
+"href": "https://www.newarab.com/news/tanker-attacked-near-hormuz-irgc-says-captured-us-vessel"
 },
 {
 "text": " · "
 },
 {
-"text": "GSM Global News (F-16 follow-up)",
-"href": "https://gsmglobalnews.com/article/d20261205-gap-f16follow1.html"
+"text": "Iran International (Ratcliffe, Araghchi)",
+"href": "https://www.iranintl.com/en/liveblog/202612052272"
 },
 {
 "text": " · "
 },
 {
-"text": "Anadolu via A News (tankers)",
-"href": "https://www.anews.com.tr/world/2026/12/05/explosions-fires-reported-aboard-5-oil-tankers-in-strait-of-hormuz-iran"
+"text": "Reuters via Kitco (Fed week ahead)",
+"href": "https://www.kitco.com/news/off-the-wire/2026-12-04/wall-st-week-ahead-fed-interest-rate-outlook-set-test-us-stock-markets"
 },
 {
 "text": " · "
 },
 {
-"text": "Khan List (Guterres, Araghchi)",
-"href": "https://khanlist.com/story/un-chief-floats-hormuz-for-enrichment-deal-says-israel-d8a77378"
-},
-{
-"text": " · "
-},
-{
-"text": "StockTitan (NVIDIA late-filing notice)",
-"href": "https://www.stocktitan.net/articles/nvidia-late-10-q-material-weaknesses-december-2026"
-},
-{
-"text": " · "
-},
-{
-"text": "AP via Yahoo Finance (closing levels)",
-"href": "https://finance.yahoo.com/markets/stocks/articles/major-us-stock-indexes-fared-211829885.html"
-},
-{
-"text": " · "
-},
-{
-"text": "Nasdaq / Motley Fool (Broadcom)",
-"href": "https://www.nasdaq.com/articles/what-watch-when-broadcom-reports-dec-9"
-},
-{
-"text": " · "
-},
-{
-"text": "Finviz (week-ahead calendar)",
-"href": "https://finviz.com/news/429896/the-week-ahead-fed-meeting-broadcom-earnings"
+"text": "Morningstar (Broadcom)",
+"href": "https://www.morningstar.com/stocks/what-watch-broadcom-earnings-ai-jitters-pressure-shares"
 }
 ],
 "seq": 30
@@ -780,6 +759,26 @@
 "in_details": true,
 "label": [
 {
+"text": "6 Dec"
+}
+],
+"runs": [
+{
+"text": "A US jet went down near Hormuz and Iran said five tankers caught fire, setting up a tense Monday for oil before the Fed.",
+"bold": true
+},
+{
+"text": " Over the weekend a US F-16 crashed off Oman (pilot rescued), Iran's Guards said five tankers caught fire in the strait and that they had seized an unmanned US vessel, and NVIDIA disclosed two weaknesses in its internal controls before its 9 Dec filing deadline. No change."
+}
+],
+"seq": 32
+},
+{
+"section": "today",
+"kind": "dt",
+"in_details": true,
+"label": [
+{
 "text": "5 Dec"
 }
 ],
@@ -792,7 +791,7 @@
 "text": " On 4 Dec NVIDIA fell about 7.5% and the S&P 500 1.5% to 7,297.07, about 6.7% below its record, while payrolls fell by 6,000 and the 10-year yield eased to about 5.01%; a December Fed hike stayed about 95% priced. No change."
 }
 ],
-"seq": 32
+"seq": 33
 },
 {
 "section": "today",
@@ -812,7 +811,7 @@
 "text": " On 3 Dec Huang told senators computers with NVIDIA chips had been smuggled into China but denied deliberate diversion; the S&P 500 held near 7,400, bitcoin fell as much as 13% to a two-year low and the yen recovered to about 160.5 per dollar after US–Japan talks. No change."
 }
 ],
-"seq": 33
+"seq": 34
 },
 {
 "section": "today",
@@ -832,7 +831,7 @@
 "text": " On 2 Dec the S&P 500 slipped 0.04% to about 7,401 and NVIDIA fell about 3% as lawmakers questioned Huang's account of chip sales to China, while the yen weakened past 161 per dollar and Brent rose to about $95–96 after more tankers hit mines. No change."
 }
 ],
-"seq": 34
+"seq": 35
 },
 {
 "section": "today",
@@ -852,7 +851,7 @@
 "text": " On 1 Dec the S&P 500 rose 0.8% to 7,404.20 and NVIDIA about 2.5–2.7% as Huang answered lawmakers' questions, while Brent jumped 4.6% to $94.64 and the 10-year yield rose to 5.05%. No change."
 }
 ],
-"seq": 35
+"seq": 36
 },
 {
 "section": "today",
@@ -872,7 +871,7 @@
 "text": " On 30 Nov Korea jumped about 5–6% and the Nikkei closed above 60,000; the S&P 500 closed 0.65% higher at 7,344.73, ending November down 3.1%, and Brent was near $92, down about a fifth on the month. No change."
 }
 ],
-"seq": 36
+"seq": 37
 },
 {
 "section": "today",
@@ -892,7 +891,7 @@
 "text": " On 29 Nov OPEC+ kept first-quarter 2027 targets unchanged and put off 2027 quotas until June after Iraq disputed its capacity estimate, while Iran's army chief said the strait stays closed until Tehran's terms are met. No change."
 }
 ],
-"seq": 37
+"seq": 38
 },
 {
 "section": "today",
@@ -912,7 +911,7 @@
 "text": " Late on 27 Nov S&P Global kept France at A+ but cut its outlook to negative, Brent settled at $95.44, up about 3% on the week, and Saudi-led forces destroyed a Houthi missile aimed at Riyadh. No change."
 }
 ],
-"seq": 38
+"seq": 39
 },
 {
 "section": "today",
@@ -932,7 +931,7 @@
 "text": " On 27 Nov the S&P 500 rose 1.6% to 7,298.34 in a shortened session, up about 5.6% on the week and 6.7% below its record, after a 40-stock Chinese chip index jumped 17.6% and Korea's KOSPI 4.3%. Gold rebounded about 2–4% from a 15-month low. No change."
 }
 ],
-"seq": 39
+"seq": 40
 },
 {
 "section": "today",
@@ -952,7 +951,7 @@
 "text": " On 26 Nov the STOXX 600 rose 1.8% and Taiwan 2.5%, the Bank of Korea raised its rate to 3.25%, and Brent rose to roughly $95–96 as more tankers were hit near Hormuz. No change."
 }
 ],
-"seq": 40
+"seq": 41
 },
 {
 "section": "today",
@@ -972,7 +971,7 @@
 "text": " On 25 Nov October core inflation (PCE) was 3.3% and growth was revised up to 4.3%; chip stocks fell more than 6% and Korea and Taiwan about 6%, but the S&P 500 closed only 0.25% lower, about 8.1% below its record. No change."
 }
 ],
-"seq": 41
+"seq": 42
 },
 {
 "section": "today",
@@ -992,7 +991,7 @@
 "text": " On 24 Nov NVIDIA fell about 6%, the chip index about 9% and Anthropic below its $83 IPO price; the S&P 500 closed 0.5% lower at 7,201.09 and the Nasdaq 1.5% lower, while the Dow gained 0.85% (closing figures, revised from late-session estimates). No change."
 }
 ],
-"seq": 42
+"seq": 43
 },
 {
 "section": "today",
@@ -1012,7 +1011,7 @@
 "text": " On 23 Nov NVIDIA rose about 31.5% and the S&P 500 about 4.7% to roughly 7,237 (closing figures, revised from earlier estimates of 33% and 5.0%), while Brent fell to a two-week low and the euro hit a 2026 low. No change."
 }
 ],
-"seq": 43
+"seq": 44
 },
 {
 "section": "today",
@@ -1032,10 +1031,10 @@
 "text": " On 22 Nov Iran said two supertankers hit mines east of the strait, at least 22 attacks on shipping had been reported in November, and Wall Street had ended the previous week with the VIX at 35.89. No change."
 }
 ],
-"seq": 44
+"seq": 45
 },
 {
-"seq": 45,
+"seq": 46,
 "section": "today",
 "kind": "dt",
 "in_details": true,
@@ -1072,7 +1071,7 @@
 "text": " On 20 Nov the S&P 500 fell 3.7% to 6,910.39, about 11.6% below its record, with NVIDIA down 14% and gold about 4.5%; the 10-year yield fell to about 4.91% as investors sought safety. No change."
 }
 ],
-"seq": 46
+"seq": 47
 },
 {
 "section": "today",
@@ -1092,7 +1091,7 @@
 "text": " Gold fell about 2% to a 14-month low and Taiwan about 4.4%, while Fed Governor Waller pushed for aggressive action in December. No change."
 }
 ],
-"seq": 47
+"seq": 48
 },
 {
 "section": "today",
@@ -1112,7 +1111,7 @@
 "text": " On 18 Nov Fed minutes pointed to a December hike, US crude fell 3–4% on a surprise rise in stockpiles, and gold fell about 3%. No change."
 }
 ],
-"seq": 48
+"seq": 49
 },
 {
 "section": "today",
@@ -1130,26 +1129,6 @@
 },
 {
 "text": " On 17 Nov the Dow fell 1.6%, software stocks led the losses, US retail sales beat forecasts and a December Fed hike was about 95% priced. No change."
-}
-],
-"seq": 49
-},
-{
-"section": "today",
-"kind": "dt",
-"in_details": true,
-"label": [
-{
-"text": "17 Nov"
-}
-],
-"runs": [
-{
-"text": "New US chip curbs sank AI stocks a day before NVIDIA's results; the S&P 500 fell 1.9%, back more than 5% below its record.",
-"bold": true
-},
-{
-"text": " The chip index fell about 4.6% and Taiwan about 6%, while Brent fell 3.6% to $92.44 on the IEA's surplus forecast. No change."
 }
 ],
 "seq": 50
@@ -1579,7 +1558,7 @@
 "kind": "p",
 "runs": [
 {
-"text": "Brent settled at $115.32 on 28 Oct. More than 30 attacks on shipping were reported in October. Qatari mediation has produced no deal. Nothing is agreed, and the strait has been largely closed since March. This is a two-way risk. A deal could send oil sharply lower; Brent fell to about $72 during the brief June truce. A longer closure keeps inflation and rates high. On 29 Nov OPEC+ kept first-quarter 2027 targets unchanged but put off 2027 quotas until June after Iraq disputed its capacity estimate; Rystad sees a 2027 surplus of about 5 million barrels a day. The same day Iran's army chief said the strait will stay closed until Tehran's terms are met. On 1 Dec Iran's parliament speaker threatened tankers, export terminals and pipelines across the Gulf if the US blockade of Iranian oil continues, and Brent jumped 4.6% to $94.64. On 4 Dec Brent settled at $91.63, lower on the week, as forecasts of a 2027 surplus of about 3 million barrels a day outweighed continuing tanker attacks. On 4 Dec a US F-16 went down off Oman near the strait; the pilot was rescued and the cause is under investigation, with Iran blaming friendly fire. On 5 Dec Iran's Revolutionary Guards said five tankers caught fire in the eastern strait and that they had seized an unmanned US vessel, while UN chief Guterres floated reopening the strait in return for US acceptance of Iran's civilian uranium enrichment."
+"text": "Nothing is agreed, and the strait has been largely closed since March. This is a two-way risk. A deal could send oil sharply lower; Brent fell to about $72 during the brief June truce. A longer closure keeps inflation and rates high. On 29 Nov OPEC+ kept first-quarter 2027 targets unchanged but put off 2027 quotas until June after Iraq disputed its capacity estimate. On 1 Dec Iran's parliament speaker threatened tankers, export terminals and pipelines across the Gulf if the US blockade of Iranian oil continues, and Brent jumped 4.6% to $94.64. On 4 Dec Brent settled at $91.63, lower on the week, as forecasts of a 2027 surplus of about 3 million barrels a day outweighed continuing tanker attacks. On 4 Dec a US F-16 went down off Oman near the strait; the pilot was rescued and the cause is under investigation, with Iran blaming friendly fire. On 5 Dec Iran's Revolutionary Guards said five tankers caught fire in the eastern strait and that they had seized an unmanned US vessel, while UN chief Guterres floated reopening the strait in return for US acceptance of Iran's civilian uranium enrichment. Also on 5 Dec a tanker south of the strait and another off the UAE caught fire after attacks, and Yemen's Houthis fired a missile at a Saudi Red Sea port. On 6 Dec CIA Director Ratcliffe said the US blockade would cut off all Iranian oil revenue by year-end."
 }
 ],
 "in_details": false
@@ -1747,6 +1726,20 @@
 {
 "text": "Anadolu via A News",
 "href": "https://www.anews.com.tr/world/2026/12/05/explosions-fires-reported-aboard-5-oil-tankers-in-strait-of-hormuz-iran"
+},
+{
+"text": " · "
+},
+{
+"text": "The New Arab",
+"href": "https://www.newarab.com/news/tanker-attacked-near-hormuz-irgc-says-captured-us-vessel"
+},
+{
+"text": " · "
+},
+{
+"text": "Iran International",
+"href": "https://www.iranintl.com/en/liveblog/202612052272"
 }
 ],
 "in_details": false
@@ -2370,7 +2363,7 @@
 ],
 "runs": [
 {
-"text": "Next Fed meeting (decision about 3 am on 10 Dec, Manila); on 4 Dec a quarter-point hike was about 95% priced (CME FedWatch), even after weak November jobs figures"
+"text": "Next Fed meeting (decision about 3 am on 10 Dec, Manila); a quarter-point hike is nearly certain on CME FedWatch data, with a small chance of half a point, and the projections are expected to show about two hikes in 2027"
 }
 ],
 "in_details": false,
@@ -2739,7 +2732,7 @@
 "in_details": false,
 "runs": [
 {
-"text": "December so far. US shares rose for a third day on 1 Dec, with the S&P 500 up 0.8% to 7,404.20, but Brent jumped 4.6% on Iran's threat to Gulf oil exports, and strong factory and job-openings figures pushed the 10-year yield back above 5% (5.05%) (Yahoo Finance, AP). On 2 Dec the S&P 500 was almost flat at 7,402.22 as NVIDIA fell on China questions, the yen weakened past 161 per dollar and Brent rose to about $95–96 on new tanker mine strikes (Reuters). On 3 Dec Huang told senators NVIDIA chips had been smuggled into China but denied deliberate diversion; US shares ended mixed with the S&P 500 near 7,400, bitcoin fell as much as 13% to a two-year low, jobless claims hit their lowest since 1969 and the yen recovered to about 160.5 after US–Japan talks (Yahoo Finance, Reuters, AP). On 4 Dec a report that OpenAI's revenue had stalled and news that NVIDIA would delay its quarterly filing sent NVIDIA down about 7.5%, Korea down 5% and the S&P 500 down 1.5% to 7,297.07, almost unchanged on the week; the US unexpectedly lost 6,000 jobs in November, but a quarter-point Fed hike on 9 Dec (US time) is still about 95% priced (AP, Yahoo Finance, GazeWire). Over the weekend a US F-16 went down near Hormuz (pilot rescued, cause under investigation), Iran said five tankers caught fire in the strait, and NVIDIA disclosed weaknesses in its internal controls in a late-filing notice (Al Jazeera, Anadolu, StockTitan)."
+"text": "December so far. US shares rose for a third day on 1 Dec, with the S&P 500 up 0.8% to 7,404.20, but Brent jumped 4.6% on Iran's threat to Gulf oil exports, and strong factory and job-openings figures pushed the 10-year yield back above 5% (5.05%) (Yahoo Finance, AP). On 2 Dec the S&P 500 was almost flat at 7,402.22 as NVIDIA fell on China questions, the yen weakened past 161 per dollar and Brent rose to about $95–96 on new tanker mine strikes (Reuters). On 3 Dec Huang told senators NVIDIA chips had been smuggled into China but denied deliberate diversion; US shares ended mixed with the S&P 500 near 7,400, bitcoin fell as much as 13% to a two-year low, jobless claims hit their lowest since 1969 and the yen recovered to about 160.5 after US–Japan talks (Yahoo Finance, Reuters, AP). On 4 Dec a report that OpenAI's revenue had stalled and news that NVIDIA would delay its quarterly filing sent NVIDIA down about 7.5%, Korea down 5% and the S&P 500 down 1.5% to 7,297.07, almost unchanged on the week; the US unexpectedly lost 6,000 jobs in November, but a quarter-point Fed hike on 9 Dec (US time) is still about 95% priced (AP, Yahoo Finance, GazeWire). Over the weekend a US F-16 went down near Hormuz (pilot rescued, cause under investigation), Iran said five tankers caught fire in the strait, and NVIDIA disclosed weaknesses in its internal controls in a late-filing notice (Al Jazeera, Anadolu, StockTitan). On 6 Dec, after more tanker attacks and a Houthi missile strike on a Saudi port, CIA Director Ratcliffe said the US blockade would cut off all Iranian oil revenue by year-end (The New Arab, Iran International)."
 }
 ],
 "seq": 142
