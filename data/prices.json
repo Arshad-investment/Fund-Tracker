@@ -1,12 +1,12 @@
 {
- "updated_at": "2026-12-08T22:04:03Z",
+ "updated_at": "2026-12-09T01:27:41Z",
  "prices": {
   "1": {
    "nav": 114.08,
    "change_pct": -0.71,
    "nav_date": "2026-12-08",
    "source_url": "https://markets.ft.com/data/funds/tearsheet/summary?s=LU0252968424:USD",
-   "checked_at": "2026-12-08T22:04:03Z",
+   "checked_at": "2026-12-09T01:27:41Z",
    "ok": true,
    "error": null
   },
@@ -15,7 +15,7 @@
    "change_pct": -0.45,
    "nav_date": "2026-12-07",
    "source_url": "https://markets.ft.com/data/funds/tearsheet/summary?s=IE00B89M2V73:USD",
-   "checked_at": "2026-12-08T22:04:03Z",
+   "checked_at": "2026-12-09T01:27:41Z",
    "ok": true,
    "error": null
   },
@@ -24,7 +24,7 @@
    "change_pct": -1.05,
    "nav_date": "2026-12-07",
    "source_url": "https://markets.ft.com/data/funds/tearsheet/summary?s=IE00BD0NCM55:EUR",
-   "checked_at": "2026-12-08T22:04:03Z",
+   "checked_at": "2026-12-09T01:27:41Z",
    "ok": true,
    "error": null
   },
@@ -33,7 +33,7 @@
    "change_pct": -0.85,
    "nav_date": "2026-12-07",
    "source_url": "https://markets.ft.com/data/funds/tearsheet/summary?s=IE00BD0NCN62:USD",
-   "checked_at": "2026-12-08T22:04:03Z",
+   "checked_at": "2026-12-09T01:27:41Z",
    "ok": true,
    "error": null
   },
@@ -42,7 +42,7 @@
    "change_pct": -0.29,
    "nav_date": "2026-12-07",
    "source_url": "https://www.ishares.com/uk/professional/en/products/287056/ishares-europe-ex-uk-index-fund-ie?siteEntryPassthrough=true",
-   "checked_at": "2026-12-08T22:04:03Z",
+   "checked_at": "2026-12-09T01:27:41Z",
    "ok": true,
    "error": null
   },
@@ -51,7 +51,7 @@
    "change_pct": -1.03,
    "nav_date": "2026-12-07",
    "source_url": "https://markets.ft.com/data/funds/tearsheet/summary?s=IE00BD575K12:USD",
-   "checked_at": "2026-12-08T22:04:03Z",
+   "checked_at": "2026-12-09T01:27:41Z",
    "ok": true,
    "error": null
   },
@@ -60,7 +60,7 @@
    "change_pct": -0.45,
    "nav_date": "2026-12-07",
    "source_url": "https://www.ishares.com/uk/professionals/en/products/307661/ishares-pacific-index-fund-ie?siteEntryPassthrough=true",
-   "checked_at": "2026-12-08T22:04:03Z",
+   "checked_at": "2026-12-09T01:27:41Z",
    "ok": true,
    "error": null
   },
@@ -69,7 +69,7 @@
    "change_pct": 0.01,
    "nav_date": "2026-12-07",
    "source_url": "https://www.ishares.com/uk/professionals/en/products/308415/ishares-uk-index-fund-ie?siteEntryPassthrough=true",
-   "checked_at": "2026-12-08T22:04:03Z",
+   "checked_at": "2026-12-09T01:27:41Z",
    "ok": true,
    "error": null
   },
@@ -78,7 +78,7 @@
    "change_pct": 0.09,
    "nav_date": "2026-12-08",
    "source_url": "https://markets.ft.com/data/funds/tearsheet/summary?s=LU1811364139:USD",
-   "checked_at": "2026-12-08T22:04:03Z",
+   "checked_at": "2026-12-09T01:27:41Z",
    "ok": true,
    "error": null
   },
@@ -87,7 +87,7 @@
    "change_pct": 0.0,
    "nav_date": "2026-12-08",
    "source_url": "https://markets.ft.com/data/funds/tearsheet/summary?s=IE00B1VR4Y86:JPY",
-   "checked_at": "2026-12-08T22:04:03Z",
+   "checked_at": "2026-12-09T01:27:41Z",
    "ok": true,
    "error": null
   },
@@ -96,7 +96,7 @@
    "change_pct": -0.91,
    "nav_date": "2026-12-07",
    "source_url": "https://markets.ft.com/data/funds/tearsheet/summary?s=LU0397155895:USD",
-   "checked_at": "2026-12-08T22:04:03Z",
+   "checked_at": "2026-12-09T01:27:41Z",
    "ok": true,
    "error": null
   },
@@ -105,7 +105,7 @@
    "change_pct": -0.89,
    "nav_date": "2026-12-07",
    "source_url": "https://markets.ft.com/data/funds/tearsheet/summary?s=LU1569385302:USD",
-   "checked_at": "2026-12-08T22:04:03Z",
+   "checked_at": "2026-12-09T01:27:41Z",
    "ok": true,
    "error": null
   },
@@ -114,7 +114,7 @@
    "change_pct": 0.01,
    "nav_date": "2026-12-08",
    "source_url": "https://markets.ft.com/data/funds/tearsheet/summary?s=IE00B8FXXP57:EUR",
-   "checked_at": "2026-12-08T22:04:03Z",
+   "checked_at": "2026-12-09T01:27:41Z",
    "ok": true,
    "error": null
   },
@@ -123,7 +123,7 @@
    "change_pct": -0.06,
    "nav_date": "2026-12-08",
    "source_url": "https://markets.ft.com/data/funds/tearsheet/summary?s=LU1551069724:USD",
-   "checked_at": "2026-12-08T22:04:03Z",
+   "checked_at": "2026-12-09T01:27:41Z",
    "ok": true,
    "error": null
   },
@@ -132,7 +132,7 @@
    "change_pct": -0.34,
    "nav_date": "2026-12-07",
    "source_url": "https://markets.ft.com/data/funds/tearsheet/summary?s=IE00BD21PZ19:EUR",
-   "checked_at": "2026-12-08T22:04:03Z",
+   "checked_at": "2026-12-09T01:27:41Z",
    "ok": true,
    "error": null
   },
@@ -141,7 +141,7 @@
    "change_pct": -0.92,
    "nav_date": "2026-12-07",
    "source_url": "https://markets.ft.com/data/funds/tearsheet/summary?s=IE00BNC0D102:USD",
-   "checked_at": "2026-12-08T22:04:03Z",
+   "checked_at": "2026-12-09T01:27:41Z",
    "ok": true,
    "error": null
   },
@@ -150,7 +150,7 @@
    "change_pct": 0.04,
    "nav_date": "2026-12-07",
    "source_url": "https://markets.ft.com/data/funds/tearsheet/summary?s=IE0034085260:USD",
-   "checked_at": "2026-12-08T22:04:03Z",
+   "checked_at": "2026-12-09T01:27:41Z",
    "ok": true,
    "error": null
   },
@@ -159,7 +159,7 @@
    "change_pct": 0.05,
    "nav_date": "2026-12-07",
    "source_url": "https://markets.ft.com/data/funds/tearsheet/summary?s=IE0032876397:EUR",
-   "checked_at": "2026-12-08T22:04:03Z",
+   "checked_at": "2026-12-09T01:27:41Z",
    "ok": true,
    "error": null
   },
@@ -168,7 +168,7 @@
    "change_pct": 0.6,
    "nav_date": "2026-12-07",
    "source_url": "https://markets.ft.com/data/funds/tearsheet/summary?s=LU0858455784:USD",
-   "checked_at": "2026-12-08T22:04:03Z",
+   "checked_at": "2026-12-09T01:27:41Z",
    "ok": true,
    "error": null
   },
@@ -177,7 +177,7 @@
    "change_pct": 0.12,
    "nav_date": "2026-12-08",
    "source_url": "https://markets.ft.com/data/funds/tearsheet/summary?s=LU0358730231:USD",
-   "checked_at": "2026-12-08T22:04:03Z",
+   "checked_at": "2026-12-09T01:27:41Z",
    "ok": true,
    "error": null
   },
@@ -186,43 +186,43 @@
    "change_pct": 0.76,
    "nav_date": "2026-12-08",
    "source_url": "https://markets.ft.com/data/funds/tearsheet/summary?s=LU0106259988:USD",
-   "checked_at": "2026-12-08T22:04:03Z",
+   "checked_at": "2026-12-09T01:27:41Z",
    "ok": true,
    "error": null
   },
   "25": {
-   "nav": 98.78,
-   "change_pct": 0.09,
-   "nav_date": "2026-12-07",
+   "nav": 98.84,
+   "change_pct": 0.06,
+   "nav_date": "2026-12-08",
    "source_url": "https://markets.ft.com/data/funds/tearsheet/summary?s=IE00B18GC888:EUR",
-   "checked_at": "2026-12-08T22:04:03Z",
+   "checked_at": "2026-12-09T01:27:41Z",
    "ok": true,
    "error": null
   },
   "26": {
-   "nav": 167.13,
-   "change_pct": 0.08,
-   "nav_date": "2026-12-07",
+   "nav": 167.24,
+   "change_pct": 0.07,
+   "nav_date": "2026-12-08",
    "source_url": "https://markets.ft.com/data/funds/tearsheet/summary?s=IE00B18GCB14:USD",
-   "checked_at": "2026-12-08T22:04:03Z",
+   "checked_at": "2026-12-09T01:27:41Z",
    "ok": true,
    "error": null
   },
   "27": {
-   "nav": 39796.9,
-   "change_pct": -0.69,
-   "nav_date": "2026-12-07",
+   "nav": 39820.61,
+   "change_pct": 0.06,
+   "nav_date": "2026-12-08",
    "source_url": "https://markets.ft.com/data/funds/tearsheet/summary?s=IE00BGCC5F53:JPY",
-   "checked_at": "2026-12-08T22:04:03Z",
+   "checked_at": "2026-12-09T01:27:41Z",
    "ok": true,
    "error": null
   },
   "28": {
-   "nav": 199.83,
-   "change_pct": 0.11,
-   "nav_date": "2026-12-07",
+   "nav": 199.58,
+   "change_pct": -0.12,
+   "nav_date": "2026-12-08",
    "source_url": "https://www.vanguardsouthamerica.com/en/product/fund/fixed-income/9919/vanguard-us-government-bond-index-fund-usd-acc",
-   "checked_at": "2026-12-08T22:04:03Z",
+   "checked_at": "2026-12-09T01:27:41Z",
    "ok": true,
    "error": null
   }
