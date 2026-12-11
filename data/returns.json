@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11T07:51:23Z",
+ "updated_at": "2026-12-11T11:10:36Z",
  "method": "NAV to NAV in the share-class currency, from data/history.csv",
  "returns": {
   "1": {
@@ -91,12 +91,12 @@
    "y1_from": "2025-12-09"
   },
   "13": {
-   "asof": "2026-12-09",
-   "nav": 37.92,
-   "ytd_pct": 4.9,
+   "asof": "2026-12-10",
+   "nav": 36.98,
+   "ytd_pct": 2.3,
    "ytd_from": "2025-12-30",
-   "y1_pct": 5.5,
-   "y1_from": "2025-12-09"
+   "y1_pct": 2.3,
+   "y1_from": "2025-12-10"
   },
   "15": {
    "asof": "2026-12-10",
