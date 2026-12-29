@@ -27,7 +27,7 @@
 "kind": "lead",
 "runs": [
 {
-"text": "Nine funds are heavily exposed to an AI-led sell-off, but AI is not the only threat. Oil lurching on every Iran headline (Brent about $88–91 on 28 Dec, after October highs above $110), a yen near 162–163 per dollar even after the Bank of Japan raised rates to 1.5%, past the 160 level that has triggered intervention, a 10-year US yield back above 5% (about 5.03% on 28 Dec) after the Fed raised rates to 4.00–4.25% and signalled two more hikes in 2027, and rising tension around Taiwan each hit different funds. Combining all of these, 11 funds rate High or Very high overall risk. Only the money market funds and cash are close to safe in every scenario."
+"text": "Nine funds are heavily exposed to an AI-led sell-off, but AI is not the only threat. Oil lurching on every Iran headline (Brent about $88–91 on 29 Dec, after October highs above $110), a yen near 162–163 per dollar even after the Bank of Japan raised rates to 1.5%, past the 160 level that has triggered intervention, a 10-year US yield back above 5% (touching about 5.10% on 29 Dec) after the Fed raised rates to 4.00–4.25% and signalled two more hikes in 2027, and rising tension around Taiwan each hit different funds. Combining all of these, 11 funds rate High or Very high overall risk. Only the money market funds and cash are close to safe in every scenario."
 }
 ],
 "in_details": false
@@ -64,7 +64,7 @@
 "kind": "meta",
 "runs": [
 {
-"text": "News updated 29 Dec 2026, 6 am Manila (markets to Mon 28 Dec close)"
+"text": "News updated 30 Dec 2026, 6 am Manila (markets to Tue 29 Dec close)"
 }
 ],
 "in_details": false
@@ -129,12 +129,12 @@
 "kind": "fact",
 "label": [
 {
-"text": "≈−5.2%"
+"text": "≈−5.5%"
 }
 ],
 "runs": [
 {
-"text": "S&P 500 below its 6 Oct record after falling 0.28% on 28 Dec to 7,409.96, as US strikes on Cuba and a new China chip law weighed on tech"
+"text": "S&P 500 below its 6 Oct record late on 29 Dec, at about 7,391, as chip stocks fell and Treasury yields rose"
 }
 ],
 "in_details": false
@@ -145,12 +145,12 @@
 "kind": "fact",
 "label": [
 {
-"text": "162.8"
+"text": "≈5.1%"
 }
 ],
 "runs": [
 {
-"text": "yen per US dollar on 28 Dec, the weakest yen in about five months and close to the 163 level that brought intervention in July"
+"text": "10-year US Treasury yield at its 29 Dec high, the highest since early December; a $44bn 7-year note sale that day drew the weakest demand since 2021"
 }
 ],
 "in_details": false
@@ -295,40 +295,42 @@
 "in_details": false
 },
 {
+"section": "today",
 "kind": "eyebrow",
+"in_details": false,
 "runs": [
 {
-"text": "Update · Tue 29 Dec 2026, 6 am Manila (covers Mon 28 Dec)"
+"text": "Update · Wed 30 Dec 2026, 6 am Manila (covers Tue 29 Dec)"
 }
 ],
-"section": "today",
-"in_details": false,
 "seq": 21
 },
 {
+"section": "today",
 "kind": "h2",
+"in_details": false,
 "runs": [
 {
-"text": "US strikes on Cuba and a China chip law that Trump lets through without signing nudge Wall Street lower; the dollar climbs to about 162.8 yen"
+"text": "Weak demand at a US debt sale and a 10-year yield near 5.1% weigh on chip stocks; Iran rejects US talks"
 }
 ],
-"section": "today",
-"in_details": false,
 "seq": 22
 },
 {
+"section": "today",
 "kind": "lead",
+"in_details": false,
 "runs": [
 {
-"text": "The US struck a military site and a naval shipyard in Havana, saying it targeted Cuba's drone and missile programme, and Cuba cut its remaining diplomatic ties. President Trump said he will not sign the China chip bill but will let it become law within days. Chip shares fell, and the S&P 500 slipped 0.28% to 7,409.96, about 5.2% below its record. Oil barely moved as Washington offered Iran direct talks. The dollar rose to about 162.8 yen, the weakest yen in about five months, and gold fell about 1.2%. No fund rating changed."
+"text": "Demand at a $44bn US 7-year note sale was the weakest since 2021, and the 10-year Treasury yield touched about 5.1%, its highest since early December. Chip shares fell before the China chip law takes effect on Friday, and Alphabet slipped after a hack of its AI code. Near the close the S&P 500 was about 0.4% lower at roughly 7,391, about 5.5% below its record. Iran rejected the US offer of direct talks and more ships were hit near Hormuz, but oil held at about $88–91 a barrel. The yen stayed near 162.7 per dollar and gold fell about 1%. No fund rating changed."
 }
 ],
-"section": "today",
-"in_details": false,
 "seq": 23
 },
 {
+"section": "today",
 "kind": "thead",
+"in_details": false,
 "cells": [
 [
 {
@@ -346,79 +348,107 @@
 }
 ]
 ],
-"section": "today",
-"in_details": false,
 "seq": 24
 },
 {
+"section": "today",
 "kind": "tr",
+"in_details": false,
 "cells": [
 [
 {
-"text": "The US strikes Cuba; Cuba cuts its remaining ties.",
+"text": "Weak demand for US government debt; the 10-year yield touches about 5.1%.",
 "bold": true
 },
 {
-"text": " On Monday (US time) President Trump said US F-35 jets hit a military facility and a naval shipyard in the Port of Havana to stop what he called an offensive drone and missile programme. Cuba denies having one; its leader called the strike limited, with a small fire and one injury. Cuba then cut its remaining diplomatic ties and ordered US diplomats out. A US official said no further strikes are planned, and China condemned the attack. Cruise lines and airlines fell, with Norwegian Cruise Line down about 3.6% in afternoon trading (political.org, Eurasia Business News, AP via KPTV)."
+"text": " The US sold $44bn of 7-year notes at 4.985%, up from 4.708% in November. Bids covered the sale only 2.30 times, the least since December 2021, and indirect bidders, a gauge of foreign demand, took about 50.5%, the least since February 2021. Monday's 2- and 5-year sales were also soft. Earlier in the day the 10-year yield touched about 5.10%, its highest since early December, and it was about 5.06% at midday; the 2-year was about 4.87–4.89% (ZeroHedge, TheStreet, StockTitan, Yahoo Finance, TradingNews)."
 }
 ],
 [
 {
-"text": "6",
-"href": "#f6"
+"text": "28",
+"href": "#f28"
 },
 {
 "text": " "
 },
 {
-"text": "4",
-"href": "#f4"
+"text": "26",
+"href": "#f26"
 },
 {
 "text": " "
 },
 {
-"text": "1",
-"href": "#f1"
+"text": "25",
+"href": "#f25"
 },
 {
 "text": " "
 },
 {
-"text": "11",
-"href": "#f11"
+"text": "9",
+"href": "#f9"
 },
 {
 "text": " "
 },
 {
-"text": "27",
-"href": "#f27"
+"text": "20",
+"href": "#f20"
+},
+{
+"text": " "
+},
+{
+"text": "21",
+"href": "#f21"
+},
+{
+"text": " "
+},
+{
+"text": "2",
+"href": "#f2"
+},
+{
+"text": " "
+},
+{
+"text": "14",
+"href": "#f14"
 }
 ],
 [
 {
-"text": "So far this is a small, contained strike, and markets treated it that way: US shares (6, 4) dipped and oil hardly moved. The dollar, not gold, gained as a haven, which hurt the gold miners (1) and the yen funds (11, 27). More strikes or Cuban retaliation would add a new source of risk."
+"text": "Investors want a higher return to lend to Washington, even before Wednesday's Fed minutes. That keeps pressure on the Treasury and global bond funds (28, 26, 25, 9), the corporate bond funds (20, 21) and real estate (2). The money market funds such as 14 keep earning more as rates stay high."
 }
 ]
 ],
-"section": "today",
-"in_details": false,
 "seq": 25
 },
 {
+"section": "today",
 "kind": "tr",
+"in_details": false,
 "cells": [
 [
 {
-"text": "Trump lets the China chip law through without signing it.",
+"text": "Wall Street slips a second day as chip stocks fall.",
 "bold": true
 },
 {
-"text": " On Sunday President Trump said he would not sign the Export Controls Modernization Act, but he is not vetoing it, so it becomes law on about 1–2 Jan (reports differ). It bars sales of NVIDIA's Blackwell chips to China and requires chips to be tracked. On Monday Korea's Kospi fell 2.1% and Hong Kong's Hang Seng 1.4%. NVIDIA was down about 3% before the US open and about 0.5% by the afternoon; Micron fell about 2%. Singapore also charged a firm with diverting about $162 million of servers with NVIDIA chips (Euronews, AP via CP24, Benzinga)."
+"text": " In the last minutes of trading the S&P 500 was down about 0.4% at roughly 7,391, about 5.5% below its record; the Nasdaq was down about 0.7% at about 24,916 and the Dow almost flat at about 50,461 (official closes were not yet out when this was written). The chip index was down about 1.5% at midday, with Micron and NVIDIA lower, as the China chip law takes effect on Friday. Alphabet fell about 1.4% after disclosing that a hacker copied code from Gemini AI models in a test system; Google says no customer data was reached. The S&P 500's 50-day average also slipped below its 200-day average, a signal some traders watch. Correction: Monday's close was 7,418.97 (−0.16%), not 7,409.96 as we reported yesterday (Business Upturn, Reuters via MarketScreener, TheStreet, StockTitan, FinChannel)."
 }
 ],
 [
+{
+"text": "13",
+"href": "#f13"
+},
+{
+"text": " "
+},
 {
 "text": "24",
 "href": "#f24"
@@ -434,13 +464,6 @@
 "text": " "
 },
 {
-"text": "13",
-"href": "#f13"
-},
-{
-"text": " "
-},
-{
 "text": "6",
 "href": "#f6"
 },
@@ -450,41 +473,6 @@
 {
 "text": "19",
 "href": "#f19"
-},
-{
-"text": " "
-},
-{
-"text": "27",
-"href": "#f27"
-}
-],
-[
-{
-"text": "The curbs are now close to certain, so attention turns to China's reply, which could include wider rare earth export limits. The chip-heavy Asian and emerging-market funds (24, 22) took the first hit. The AI-heavy global funds (13, 6, 19) and Japan's chip shares (27) are next in line if Beijing retaliates."
-}
-]
-],
-"section": "today",
-"in_details": false,
-"seq": 26
-},
-{
-"kind": "tr",
-"cells": [
-[
-{
-"text": "Wall Street ends a thin day slightly lower; the yen weakens again.",
-"bold": true
-},
-{
-"text": " The S&P 500 fell 0.28% to 7,409.96, the Dow 0.21% to 50,430.67 and the Nasdaq 0.47% to 25,069.52 (Business Upturn). The 10-year US yield held at about 5.03% and the 2-year was about 4.85%. The dollar rose to about 162.8 yen from 161.9, its highest in about five months. The Bank of Japan's summary of its 18 Dec meeting showed one member saw the yen as among the most important drivers of prices, while the two dissenters wanted to wait; a Reuters poll expects a rise to 1.75% by end-March. Gold fell about 1.2% to roughly $3,600 an ounce and bitcoin about 3% to about $48,500 (Eurasia Business News, AP via CP24, Business Recorder, Yahoo Finance)."
-}
-],
-[
-{
-"text": "6",
-"href": "#f6"
 },
 {
 "text": " "
@@ -497,72 +485,30 @@
 "text": " "
 },
 {
-"text": "13",
-"href": "#f13"
-},
-{
-"text": " "
-},
-{
-"text": "19",
-"href": "#f19"
-},
-{
-"text": " "
-},
-{
-"text": "11",
-"href": "#f11"
-},
-{
-"text": " "
-},
-{
-"text": "27",
-"href": "#f27"
-},
-{
-"text": " "
-},
-{
-"text": "1",
-"href": "#f1"
-},
-{
-"text": " "
-},
-{
-"text": "28",
-"href": "#f28"
-},
-{
-"text": " "
-},
-{
-"text": "26",
-"href": "#f26"
+"text": "3",
+"href": "#f3"
 }
 ],
 [
 {
-"text": "The S&P 500 is back just below the −5% level, so the first row of the Buying a dip tab applies again. A yen nearer 163, where Japan intervened in July, raises the chance of sudden action that would lift the yen funds (11, 27). With yields steady near 5%, the bond funds (28, 26) barely moved. Gold keeps failing as a haven, which weighs on the gold miners (1)."
+"text": "A small, orderly fall led by AI and chip names, which matters most for 13, 24, 22, 6 and 19. The S&P 500 is back below the −5% level (~7,430), so the −5% row of Buying a dip applies; the −10% level (~7,040) is still about 4.8% lower."
 }
 ]
 ],
-"section": "today",
-"in_details": false,
-"seq": 27
+"seq": 26
 },
 {
+"section": "today",
 "kind": "tr",
+"in_details": false,
 "cells": [
 [
 {
-"text": "Washington offers Iran direct talks; oil barely moves.",
+"text": "Iran rejects the US offer of talks; more ships are hit near Hormuz; oil holds steady.",
 "bold": true
 },
 {
-"text": " A senior Iranian official said Vice President Vance and Treasury Secretary Bessent proposed direct talks in a message earlier in December. Tehran has not replied, and its foreign minister says there is no serious negotiating track. Iran still wants, among other things, an end to the US naval blockade before it lifts Hormuz restrictions. Brent eased about 0.3–0.4% to roughly $88–90.5 a barrel, depending on the contract month, and US crude was about $80 (PiQ Markets, Cornerstone Futures, Euronews, AP via KPTV)."
+"text": " Iran said it will not negotiate unless US sanctions are lifted and the naval blockade ends, which the US offer left out; state TV listed seven conditions. On Monday two tankers were hit near Oman, and an Indian sailor was killed when a drone struck the cargo ship Ocean Freedom. The US said it destroyed an Iranian sea drone it suspected of laying mines. February Brent rose more than 1% early, to about $91.2–91.4, then fell back to about $90; the March contract, which takes over after Wednesday's expiry, was about $88. US crude was about $79.6–80.9. US emergency oil stocks fell to 255.7 million barrels, the lowest since records began in 1982 (Quartz, Reuters via Yahoo, BBN Times, The Company Chronicle)."
 }
 ],
 [
@@ -604,20 +550,90 @@
 {
 "text": "22",
 "href": "#f22"
+},
+{
+"text": " "
+},
+{
+"text": "19",
+"href": "#f19"
 }
 ],
 [
 {
-"text": "An offer of talks is a first step toward a deal that could push oil sharply lower. That would hurt the commodity fund (12) and the UK fund's oil shares (8) and help oil importers (5, 23, 27, 22). Until Iran replies, flows stay well below normal and oil stays near $90."
+"text": "No deal is close, so oil stays high and jumpy. That supports the commodity fund (12) and the UK fund's oil companies (8), and weighs on oil importers: Europe (5), Japan (27) and the Asian funds (22, 23). After the Brent roll some sites will show oil about $2 cheaper with no real fall."
 }
 ]
 ],
+"seq": 27
+},
+{
 "section": "today",
+"kind": "tr",
 "in_details": false,
+"cells": [
+[
+{
+"text": "Asia rallies; the yen holds near 162.7; gold falls about 1%.",
+"bold": true
+},
+{
+"text": " Before Wall Street's dip, Asian shares rose as Cuba did not retaliate: Taiwan gained 1.8%, Korea's Kospi 1.2% to 5,200.88, Hong Kong's Hang Seng 1.1%, Japan's Nikkei 0.7% to 60,377.70 and Australia's ASX 200 0.6% (AP via Blaze Trends). The dollar was flat at about 162.7 yen, close to the level that brought joint US–Japan intervention in July, with no new warnings from Tokyo (FXStreet). Gold fell about 1% to roughly $3,560–3,570 an ounce and bitcoin about 1.4% to about $47,900 (TheStreet, Business Upturn, Yahoo Finance)."
+}
+],
+[
+{
+"text": "24",
+"href": "#f24"
+},
+{
+"text": " "
+},
+{
+"text": "22",
+"href": "#f22"
+},
+{
+"text": " "
+},
+{
+"text": "7",
+"href": "#f7"
+},
+{
+"text": " "
+},
+{
+"text": "27",
+"href": "#f27"
+},
+{
+"text": " "
+},
+{
+"text": "11",
+"href": "#f11"
+},
+{
+"text": " "
+},
+{
+"text": "1",
+"href": "#f1"
+}
+],
+[
+{
+"text": "The Asian funds (24, 22, 7) got a lift that Wall Street's chip slide may take back on Wednesday. The yen funds (11, 27) stay on intervention watch; a sudden yen jump would lift them in dollar terms. The gold miners (1) keep losing ground as yields rise."
+}
+]
+],
 "seq": 28
 },
 {
+"section": "today",
 "kind": "tr",
+"in_details": false,
 "cells": [
 [
 {
@@ -625,7 +641,7 @@
 "bold": true
 },
 {
-"text": " Tue 29 Dec, night: US house prices. Wed 30 Dec, early morning: US sale of $44bn of 7-year notes, after $69bn of 2-year and $70bn of 5-year notes on Monday; 30 Dec: the February Brent oil contract expires. Thu 31 Dec, 3 am: Fed minutes from the 9 Dec rate rise, with January hike odds about 85% (24 Dec). Thu 31 Dec: China's official factory surveys (PMIs); Japanese, Korean and German markets closed. Fri 1 Jan: global markets closed; the chip law is due to take effect around now. 21–22 Jan: next Bank of Japan meeting (Kalkine, Cornerstone Futures, Business Recorder, Euronews)."
+"text": " Wed 30 Dec: the February Brent contract expires. Thu 31 Dec, 3 am: Fed minutes from the 9 Dec rate rise, with January hike odds about 85% (24 Dec). Thu 31 Dec: last trading day of 2026 on Wall Street; US weekly jobless claims at 9:30 pm. Fri 1 Jan: New Year's Day, markets closed; the China chip law takes effect. 10 Jan: China's pause on some rare-earth export rules ends. 28 Jan, about 3 am: next Fed decision (BBN Times, Kalkine, AP via CP24, FinancialMarkets.com)."
 }
 ],
 [
@@ -672,124 +688,143 @@
 "text": " "
 },
 {
-"text": "11",
-"href": "#f11"
-},
-{
-"text": " "
-},
-{
-"text": "27",
-"href": "#f27"
-},
-{
-"text": " "
-},
-{
 "text": "12",
 "href": "#f12"
 }
 ],
 [
 {
-"text": "The Fed minutes matter most for the bond funds (28, 26) and US shares (6, 4). The chip law and China's PMIs matter for 24 and 22. The yen funds (11, 27) stay on intervention watch, and the Brent expiry can make oil, and the commodity fund (12), jumpy."
+"text": "The Fed minutes matter most for the bond funds (28, 26) and US shares (6, 4): talk of more hikes would push yields higher. The chip law and any Chinese reply on rare earths matter for 24 and 22. The Brent expiry can make the commodity fund (12) jumpy."
 }
 ]
 ],
-"section": "today",
-"in_details": false,
 "seq": 29
 },
 {
+"section": "today",
 "kind": "p",
+"in_details": false,
 "runs": [
 {
 "text": "Sources: "
 },
 {
-"text": "Business Upturn (US close)",
-"href": "https://businessupturn.com/usa/money/us-markets/us-stocks-edge-down-in-quiet-monday-session/"
+"text": "Business Upturn (US late trade)",
+"href": "https://businessupturn.com/usa/money/us-markets/us-stocks-slip-on-tuesday-as-nasdaq-leads-decline-2/"
 },
 {
 "text": " · "
 },
 {
-"text": "AP via KPTV (Cuba, afternoon trade)",
-"href": "https://www.kptv.com/2026/12/28/us-stocks-lower-following-us-strikes-cuba-pullback-big-tech-stocks/"
+"text": "Reuters via MarketScreener (chips, Alphabet)",
+"href": "https://www.marketscreener.com/news/wall-st-slips-as-ai-jitters-rising-yields-curb-risk-appetite-ce7959d8dd88f427"
 },
 {
 "text": " · "
 },
 {
-"text": "political.org (Cuba, chip law)",
-"href": "https://political.org/2026/12/28/wall-street-slips-after-u-s-strikes-on-cuba-as-chip-curbs-add-pressure/"
+"text": "TheStreet (chip index, gold, auction)",
+"href": "https://pro.thestreet.com/stock-market-today/2026-12-29#update-wp:43777"
 },
 {
 "text": " · "
 },
 {
-"text": "Eurasia Business News (Cuba, yields, yen)",
-"href": "https://eurasiabusinessnews.com/2026/12/28/stock-market-today-december-28-2026-stocks-fall-and-the-dollar-strengthens-after-u-s-strikes-cuba/"
+"text": "ZeroHedge (7-year auction)",
+"href": "https://www.zerohedge.com/markets/terrible-7-year-auction-closes-out-2026-biggest-tail-3-years-lowest-foreign-demand-2021"
 },
 {
 "text": " · "
 },
 {
-"text": "Euronews (chip law, oil, euro)",
-"href": "https://euronews.com/2026/12/28/wall-street-slips-and-dollar-rises-after-us-strikes-on-cuba"
+"text": "StockTitan (yields, Alphabet)",
+"href": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026"
 },
 {
 "text": " · "
 },
 {
-"text": "AP via CP24 (Asia, yen)",
-"href": "https://www.cp24.com/news/money/2026/12/28/world-shares-are-mixed-and-us-futures-slip-after-us-launches-strikes-on-cuba/"
+"text": "Yahoo Finance (yields, gold, bitcoin)",
+"href": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html"
 },
 {
 "text": " · "
 },
 {
-"text": "Yahoo Finance (gold, bitcoin)",
-"href": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html"
+"text": "TradingNews (Monday close, yields)",
+"href": "https://www.tradingnews.com/news/stock-market-today-sp-500-spx-death-cross-7556-target-nasdaq-ixic-dow-dji-slip-ionq-jumps"
 },
 {
 "text": " · "
 },
 {
-"text": "Benzinga (NVIDIA)",
-"href": "https://benzinga.com/markets/tech/26/12/64445048/why-is-nvidia-stock-falling-monday-2"
+"text": "FinChannel (Monday close)",
+"href": "https://finchannel.com/wall-street-ends-lower-after-cuba-strikes-as-chip-stocks-recover/146353/american-business-trends/stock-prices/2026/12/"
 },
 {
 "text": " · "
 },
 {
-"text": "PiQ Markets (Iran talks)",
-"href": "https://piqmarkets.com/story/brent-trades-at-90-75-as-us-pushes-direct-iran-talks"
+"text": "Quartz (Iran rejects talks)",
+"href": "https://qz.com/oil-prices-iran-rejects-us-direct-talks-122926"
 },
 {
 "text": " · "
 },
 {
-"text": "Cornerstone Futures (oil, Brent expiry)",
-"href": "https://www.cornerstonefuturesllc.com/post/oil-shrugs-off-the-havana-strike-as-washington-s-letter-to-tehran-goes-unanswered"
+"text": "Reuters via Yahoo (oil, tankers)",
+"href": "https://sg.finance.yahoo.com/news/oil-prices-steady-traders-weigh-125158417.html"
 },
 {
 "text": " · "
 },
 {
-"text": "Business Recorder (Bank of Japan summary)",
-"href": "https://www.brecorder.com/news/40455605/bank-of-japan-debated-inflationary-impact-of-weak-yen-december-summary-shows"
+"text": "BBN Times (Hormuz, Brent expiry)",
+"href": "https://www.bbntimes.com/financial/oil-price-today-brent-hormuz-attack-iran-terms"
 },
 {
 "text": " · "
 },
 {
-"text": "Kalkine (Fed minutes, note sales)",
+"text": "The Company Chronicle (March Brent)",
+"href": "https://thecompanychronicle.com/story/oil-brent-steady-hormuz-tanker-strikes-december-29-2026"
+},
+{
+"text": " · "
+},
+{
+"text": "AP via Blaze Trends (Asia)",
+"href": "https://blazetrends.com/asian-stocks-rise-as-taiwan-gains-1-8-after-us-cuba-strike/"
+},
+{
+"text": " · "
+},
+{
+"text": "FXStreet (yen)",
+"href": "https://www.fxstreet.com/news/japanese-yen-holds-steady-as-intervention-risks-counter-us-dollar-strength-202612291806"
+},
+{
+"text": " · "
+},
+{
+"text": "AP via CP24 (Cuba, jobless claims)",
+"href": "https://www.cp24.com/news/money/2026/12/29/wall-street-opens-mostly-lower-as-declines-in-travel-and-tech-stocks-weigh-on-market/"
+},
+{
+"text": " · "
+},
+{
+"text": "Kalkine (Fed minutes)",
 "href": "https://kalkine.com/news/general-news/how-will-markets-read-the-fed-minutes-on-december-30-with-january-hike-odds-near-85"
+},
+{
+"text": " · "
+},
+{
+"text": "FinancialMarkets.com (chip law, rare earths)",
+"href": "https://www.financialmarkets.com/article/what-4-86-couldnt-buy-who-shrugged-off-the-chip-bill-the-takeovers-bigger-check"
 }
 ],
-"section": "today",
-"in_details": false,
 "seq": 30
 },
 {
@@ -801,6 +836,26 @@
 "text": "Earlier updates"
 }
 ]
+},
+{
+"section": "today",
+"kind": "dt",
+"in_details": true,
+"label": [
+{
+"text": "29 Dec"
+}
+],
+"runs": [
+{
+"text": "US strikes on Cuba and a China chip law that Trump lets through without signing nudge Wall Street lower; the dollar climbs to about 162.8 yen.",
+"bold": true
+},
+{
+"text": " On 28 Dec the S&P 500 fell 0.16% to 7,418.97 (first given here as 7,409.96), about 5.1% below its record, after the US struck Havana and Cuba cut its remaining ties; Washington offered Iran direct talks, Brent eased to about $88–90.5 and gold fell about 1.2%. No change."
+}
+],
+"seq": 32
 },
 {
 "section": "today",
@@ -820,7 +875,7 @@
 "text": " Over the weekend a second tanker in three days was hit off Saudi Arabia's Jubail, Iran claimed two more mine strikes, and China closed two probes into US trade practices without publishing findings. No change."
 }
 ],
-"seq": 32
+"seq": 33
 },
 {
 "section": "today",
@@ -840,7 +895,7 @@
 "text": " Over the weekend China's commerce ministry warned that the chip bill would cause severe disruption to supply chains and promised countermeasures, Iran's foreign minister said there are no serious ceasefire talks with the US, and Brent's last settle was $90.80. No change."
 }
 ],
-"seq": 33
+"seq": 34
 },
 {
 "section": "today",
@@ -860,7 +915,7 @@
 "text": " On 25 Dec, with US and European markets shut, Tokyo's Nikkei fell 0.6% as chip stocks slid after President Trump said he will sign the China chip bill; Tokyo core inflation rose to 3.1%, Japan approved a record ¥151.66 trillion budget and Brent's last settle was about $90.80. No change."
 }
 ],
-"seq": 34
+"seq": 35
 },
 {
 "section": "today",
@@ -880,7 +935,7 @@
 "text": " On 24 Dec, in a shortened session, the S&P 500 rose 0.7% to 7,430.93, about 5.0% below its record, after the US and China extended their trade truce to 10 July 2027; Brent held near $90 and the yen near 162 per dollar. No change."
 }
 ],
-"seq": 35
+"seq": 36
 },
 {
 "section": "today",
@@ -900,7 +955,7 @@
 "text": " On 23 Dec the S&P 500 rose 0.8% to 7,378.44, about 5.6% below its record, as NVIDIA rebounded 4.4%; core PCE inflation hit 3.4%, a three-year high, and Brent fell 3.5% to $90.65 after President Trump said he has no immediate plan for new strikes on Iran. No change."
 }
 ],
-"seq": 36
+"seq": 37
 },
 {
 "section": "today",
@@ -920,7 +975,7 @@
 "text": " On 22 Dec the S&P 500 fell 0.4% to 7,318.07, about 6.4% below its record, as NVIDIA fell 4.6% after S&P Global cut its credit rating; Brent jumped 3.6% to $93.90 as attacks spread to Iraq and Saudi Arabia, and US consumer confidence fell to 92.2. No change."
 }
 ],
-"seq": 37
+"seq": 38
 },
 {
 "section": "today",
@@ -940,10 +995,10 @@
 "text": " On 21 Dec the S&P 500 rose 0.7% to about 7,350, about 6.0% below its record, as chip-equipment makers fell before the House vote on chip curbs; Brent settled at $90.61 and the 10-year yield closed back above 5%. No change."
 }
 ],
-"seq": 38
+"seq": 39
 },
 {
-"seq": 39,
+"seq": 40,
 "section": "today",
 "kind": "dt",
 "in_details": true,
@@ -963,7 +1018,7 @@
 ]
 },
 {
-"seq": 40,
+"seq": 41,
 "section": "today",
 "kind": "dt",
 "in_details": true,
@@ -983,7 +1038,7 @@
 ]
 },
 {
-"seq": 41,
+"seq": 42,
 "section": "today",
 "kind": "dt",
 "in_details": true,
@@ -1003,7 +1058,7 @@
 ]
 },
 {
-"seq": 42,
+"seq": 43,
 "section": "today",
 "kind": "dt",
 "in_details": true,
@@ -1023,7 +1078,7 @@
 ]
 },
 {
-"seq": 43,
+"seq": 44,
 "section": "today",
 "kind": "dt",
 "in_details": true,
@@ -1043,7 +1098,7 @@
 ]
 },
 {
-"seq": 44,
+"seq": 45,
 "section": "today",
 "kind": "dt",
 "in_details": true,
@@ -1063,7 +1118,7 @@
 ]
 },
 {
-"seq": 45,
+"seq": 46,
 "section": "today",
 "kind": "dt",
 "in_details": true,
@@ -1083,7 +1138,7 @@
 ]
 },
 {
-"seq": 46,
+"seq": 47,
 "section": "today",
 "kind": "dt",
 "in_details": true,
@@ -1103,7 +1158,7 @@
 ]
 },
 {
-"seq": 47,
+"seq": 48,
 "section": "today",
 "kind": "dt",
 "in_details": true,
@@ -1123,7 +1178,7 @@
 ]
 },
 {
-"seq": 48,
+"seq": 49,
 "section": "today",
 "kind": "dt",
 "in_details": true,
@@ -1143,7 +1198,7 @@
 ]
 },
 {
-"seq": 49,
+"seq": 50,
 "section": "today",
 "kind": "dt",
 "in_details": true,
@@ -1159,26 +1214,6 @@
 },
 {
 "text": " On 10 Dec the S&P 500 fell 2.91% to about 7,046, about 9.9% below its record, as NVIDIA hit a 2026 low after its delayed filing warned of possible fines; Broadcom rose on strong AI chip sales. No change."
-}
-]
-},
-{
-"seq": 50,
-"section": "today",
-"kind": "dt",
-"in_details": true,
-"label": [
-{
-"text": "10 Dec"
-}
-],
-"runs": [
-{
-"text": "The Fed raised rates to 4.00–4.25% and signalled two more hikes in 2027; Wall Street dipped, then ended flat.",
-"bold": true
-},
-{
-"text": " On 9 Dec the S&P 500 fell about 0.9% after the 12–0 decision but closed flat at 7,257.45, about 7.2% below its record, while Tokyo Electron's 9% drop led Asian chip stocks lower and the yen weakened to about 161.3 per dollar. No change."
 }
 ]
 },
@@ -1789,7 +1824,7 @@
 "kind": "p",
 "runs": [
 {
-"text": "Nothing is agreed, and the strait has been largely closed since March. This is a two-way risk. A deal could send oil sharply lower; a longer closure keeps inflation and rates high. On 24 Dec two tankers were hit off Oman, one off Sohar with several casualties; President Trump said more oil flows through Hormuz than before the war but that the US could decide on military action in January. Brent settled at about $90.80. On 25 Dec Iran claimed two more tankers hit mines and threatened US AI sites in the region if attacks resume; Kpler put flows at 11.9 million barrels a day in the week to 22 Dec, about 70% of the pre-war level. On 26 Dec Iran's foreign minister said there are no serious ceasefire talks with the US, and Iran's Guards claimed four more tankers hit mines, which could not be verified; verified transits ran at about 25 a day in 10–16 Dec, roughly 20% of pre-war traffic by ship count. On 27 Dec a tanker about 69 nautical miles north-east of Saudi Arabia's Jubail was hit in the engine room, the second strike there in three days, and Iran claimed two more tankers hit mines. On 28 Dec a senior Iranian official said Vance and Bessent had proposed direct talks in a message earlier in December; Tehran had not replied, and Brent eased to about $88–90.5, depending on the contract month."
+"text": "Nothing is agreed, and the strait has been largely closed since March. This is a two-way risk. A deal could send oil sharply lower; a longer closure keeps inflation and rates high. On 25 Dec Iran claimed two more tankers hit mines and threatened US AI sites in the region if attacks resume; Kpler put flows at 11.9 million barrels a day in the week to 22 Dec, about 70% of the pre-war level. On 26 Dec Iran's foreign minister said there are no serious ceasefire talks with the US, and Iran's Guards claimed four more tankers hit mines, which could not be verified; verified transits ran at about 25 a day in 10–16 Dec, roughly 20% of pre-war traffic by ship count. On 27 Dec a tanker about 69 nautical miles north-east of Saudi Arabia's Jubail was hit in the engine room, the second strike there in three days, and Iran claimed two more tankers hit mines. On 28 Dec a senior Iranian official said Vance and Bessent had proposed direct talks in a message earlier in December; Tehran had not replied, and Brent eased to about $88–90.5, depending on the contract month. On 29 Dec Iran rejected the offer, saying talks need US sanctions lifted and the blockade ended; two tankers had been hit near Oman the day before, an Indian sailor was killed on the cargo ship Ocean Freedom, and February Brent held near $90."
 }
 ],
 "in_details": false
@@ -2293,6 +2328,20 @@
 {
 "text": "Cornerstone Futures (28 Dec)",
 "href": "https://www.cornerstonefuturesllc.com/post/oil-shrugs-off-the-havana-strike-as-washington-s-letter-to-tehran-goes-unanswered"
+},
+{
+"text": " · "
+},
+{
+"text": "Quartz (29 Dec)",
+"href": "https://qz.com/oil-prices-iran-rejects-us-direct-talks-122926"
+},
+{
+"text": " · "
+},
+{
+"text": "BBN Times (29 Dec)",
+"href": "https://www.bbntimes.com/financial/oil-price-today-brent-hormuz-attack-iran-terms"
 }
 ],
 "in_details": false
@@ -2326,7 +2375,7 @@
 "kind": "p",
 "runs": [
 {
-"text": "The 10-year Treasury yield touched 5.35% on 8 Oct, the highest since 2002. October core inflation (PCE) was 3.3%, above forecasts. Rising yields hurt bonds, REITs and expensive growth stocks at the same time, as in 2022. On 9 Dec the Fed raised rates by a quarter point to 4.00–4.25% in a 12–0 vote, its second hike this year. The median official sees two more hikes in 2027, to about 4.6%, and core inflation of 2.7% in 2027; Warsh said inflation is too high but not getting worse. On 18 Dec the 10-year yield held near 4.98% and the 2-year was about 4.80%; Chicago Fed President Goolsbee said inflation is turning into something like overheating, and January hike odds stayed around 80% or higher. On 21 Dec the 10-year yield closed back above 5%, at about 5.01%, for the first time in two weeks. On 22 Dec it held at 5.01%, consumer confidence fell to 92.2 from 102.4, and January hike odds were about 85%. On 23 Dec November core PCE inflation came in at 3.4%, above the 3.3% forecast and the highest since November 2023; third-quarter growth was confirmed at 4.3%, the 10-year yield was about 5.03% and January hike odds were about 83–87%. On 24 Dec jobless claims held at 181,000, the Atlanta Fed's fourth-quarter growth estimate fell to 0.8% from 1.5%, the 10-year yield was about 5.03% and January hike odds were about 85%."
+"text": "The 10-year Treasury yield touched 5.35% on 8 Oct, the highest since 2002. October core inflation (PCE) was 3.3%, above forecasts. Rising yields hurt bonds, REITs and expensive growth stocks at the same time, as in 2022. On 9 Dec the Fed raised rates by a quarter point to 4.00–4.25% in a 12–0 vote, its second hike this year. The median official sees two more hikes in 2027, to about 4.6%, and core inflation of 2.7% in 2027; Warsh said inflation is too high but not getting worse. On 21 Dec the 10-year yield closed back above 5%, at about 5.01%, for the first time in two weeks. On 22 Dec it held at 5.01%, consumer confidence fell to 92.2 from 102.4, and January hike odds were about 85%. On 23 Dec November core PCE inflation came in at 3.4%, above the 3.3% forecast and the highest since November 2023; third-quarter growth was confirmed at 4.3%, the 10-year yield was about 5.03% and January hike odds were about 83–87%. On 24 Dec jobless claims held at 181,000, the Atlanta Fed's fourth-quarter growth estimate fell to 0.8% from 1.5%, the 10-year yield was about 5.03% and January hike odds were about 85%. On 29 Dec a $44bn 7-year note sale drew the weakest demand since 2021, at a yield of 4.985%, and the 10-year yield touched about 5.10%, its highest since early December."
 }
 ],
 "in_details": false
@@ -2571,6 +2620,20 @@
 {
 "text": "Anchor Bullion (24 Dec)",
 "href": "https://anchorbullion.com/blogs/market-intelligence/gold-christmas-eve-2026-12-24"
+},
+{
+"text": " · "
+},
+{
+"text": "ZeroHedge (29 Dec)",
+"href": "https://www.zerohedge.com/markets/terrible-7-year-auction-closes-out-2026-biggest-tail-3-years-lowest-foreign-demand-2021"
+},
+{
+"text": " · "
+},
+{
+"text": "StockTitan (29 Dec)",
+"href": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026"
 }
 ],
 "in_details": false
@@ -3359,7 +3422,7 @@
 "kind": "p",
 "runs": [
 {
-"text": "Gold briefly fell below $4,000 on 23 Oct, about a quarter under its January record, dropping alongside stocks as leveraged investors raised cash, so it did not behave as a safe haven. On 20 Nov it fell about 4.5% to roughly $3,519 (futures), and on 25 Nov it touched about $3,426, its lowest since September 2025, before recovering. On 15 Dec it was about $3,688, and Australia's central bank disclosed it had sold about 36 tonnes, a little under half its gold, between September and early November. On 18 Dec it fell about 1.4% to roughly $3,650 as Fed hike bets held and the dollar stayed firm, and on 21 Dec about 1% more to roughly $3,635. On 22 Dec it fell about 1% again, below $3,600, its lowest since 2 Dec. On 24 Dec it rose about 0.5% to roughly $3,645–3,650, still about 16% lower for 2026 on futures prices. On 28 Dec it fell about 1.2% to roughly $3,600, even as the US struck Cuba. In Australia, the RBA hiked a fifth time this year on 3 Nov, to 4.85%, the highest since 2008, in a split 6–3 vote that dropped its tightening bias. On 25 Nov October inflation rose to 4.9%, above forecasts, adding pressure for another hike. On 8 Dec the RBA held at 4.85% in a unanimous vote, citing fuel and labour costs, and the Australian dollar fell to a one-year low."
+"text": "Gold briefly fell below $4,000 on 23 Oct, about a quarter under its January record, dropping alongside stocks as leveraged investors raised cash, so it did not behave as a safe haven. On 20 Nov it fell about 4.5% to roughly $3,519 (futures), and on 25 Nov it touched about $3,426, its lowest since September 2025, before recovering. On 15 Dec it was about $3,688, and Australia's central bank disclosed it had sold about 36 tonnes, a little under half its gold, between September and early November. On 21 Dec it was roughly $3,635. On 22 Dec it fell about 1% again, below $3,600, its lowest since 2 Dec. On 24 Dec it rose about 0.5% to roughly $3,645–3,650, still about 16% lower for 2026 on futures prices. On 28 Dec it fell about 1.2% to roughly $3,600, even as the US struck Cuba, and on 29 Dec about 1% more, to roughly $3,560–3,570. In Australia, the RBA hiked a fifth time this year on 3 Nov, to 4.85%, the highest since 2008, in a split 6–3 vote that dropped its tightening bias. On 25 Nov October inflation rose to 4.9%, above forecasts, adding pressure for another hike. On 8 Dec the RBA held at 4.85% in a unanimous vote, citing fuel and labour costs, and the Australian dollar fell to a one-year low."
 }
 ],
 "in_details": false
@@ -3485,6 +3548,13 @@
 {
 "text": "Yahoo Finance (28 Dec)",
 "href": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html"
+},
+{
+"text": " · "
+},
+{
+"text": "TheStreet (29 Dec)",
+"href": "https://pro.thestreet.com/stock-market-today/2026-12-29#update-wp:43777"
 }
 ],
 "in_details": false
@@ -3512,12 +3582,12 @@
 "in_details": false,
 "label": [
 {
-"text": "30 Dec, early morning"
+"text": "30 Dec"
 }
 ],
 "runs": [
 {
-"text": "US sale of $44bn of 7-year notes; the February Brent oil contract expires on 30 Dec"
+"text": "The February Brent oil contract expires; the March contract trades about $2 lower"
 }
 ],
 "seq": 124
@@ -3560,12 +3630,12 @@
 "in_details": false,
 "label": [
 {
-"text": "1 Jan"
+"text": "31 Dec, 9:30 pm"
 }
 ],
 "runs": [
 {
-"text": "New Year's Day: global markets closed"
+"text": "US weekly jobless claims, on the last trading day of 2026 on Wall Street"
 }
 ],
 "seq": 127
@@ -3576,15 +3646,31 @@
 "in_details": false,
 "label": [
 {
-"text": "1–2 Jan"
+"text": "1 Jan"
 }
 ],
 "runs": [
 {
-"text": "The chip export bill becomes law without President Trump's signature (reports say 1 or 2 Jan); China has threatened countermeasures. This Congress ends on 3 Jan"
+"text": "New Year's Day: global markets closed"
 }
 ],
 "seq": 128
+},
+{
+"section": "otherrisks",
+"kind": "dt",
+"in_details": false,
+"label": [
+{
+"text": "1 Jan"
+}
+],
+"runs": [
+{
+"text": "The China chip export law takes effect without President Trump's signature; China has threatened countermeasures. This Congress ends on 3 Jan"
+}
+],
+"seq": 129
 },
 {
 "section": "otherrisks",
@@ -3600,7 +3686,7 @@
 "text": "Up to 303 million more Anthropic shares become free to sell (from the US open); the first 303 million were released on 15 Dec"
 }
 ],
-"seq": 129
+"seq": 130
 },
 {
 "section": "otherrisks",
@@ -3616,7 +3702,23 @@
 "text": "Australian inflation figures"
 }
 ],
-"seq": 130
+"seq": 131
+},
+{
+"section": "otherrisks",
+"kind": "dt",
+"in_details": false,
+"label": [
+{
+"text": "10 Jan"
+}
+],
+"runs": [
+{
+"text": "China's pause on some rare-earth export rules ends; the wider US–China trade truce runs to 10 Jul"
+}
+],
+"seq": 132
 },
 {
 "section": "otherrisks",
@@ -3632,7 +3734,7 @@
 "text": "Bank of Japan Deputy Governor Uchida speaks, ten days before the next decision"
 }
 ],
-"seq": 131
+"seq": 133
 },
 {
 "section": "otherrisks",
@@ -3648,7 +3750,7 @@
 "text": "Next Bank of Japan decision, after the rise to 1.5% on 18 Dec; on 24 Dec Ueda signalled more rises without a date, most economists expect March, and a Reuters poll sees 1.75% by end-March"
 }
 ],
-"seq": 132
+"seq": 134
 },
 {
 "section": "otherrisks",
@@ -3664,10 +3766,10 @@
 "text": "Next Fed decision; markets put about 85% odds on another quarter-point rise (24 Dec)"
 }
 ],
-"seq": 133
+"seq": 135
 },
 {
-"seq": 134,
+"seq": 136,
 "section": "otherrisks",
 "kind": "dt",
 "in_details": false,
@@ -3683,7 +3785,7 @@
 ]
 },
 {
-"seq": 135,
+"seq": 137,
 "section": "otherrisks",
 "kind": "dt",
 "in_details": false,
@@ -3699,7 +3801,7 @@
 ]
 },
 {
-"seq": 136,
+"seq": 138,
 "section": "otherrisks",
 "kind": "dt",
 "in_details": false,
@@ -3728,10 +3830,10 @@
 "text": "Extended US–China trade truce ends; on 23 Dec it was pushed back six months from 10 Jan"
 }
 ],
-"seq": 137
+"seq": 139
 },
 {
-"seq": 138,
+"seq": 140,
 "section": "context",
 "kind": "eyebrow",
 "runs": [
@@ -3742,7 +3844,7 @@
 "in_details": false
 },
 {
-"seq": 139,
+"seq": 141,
 "section": "context",
 "kind": "h2",
 "runs": [
@@ -3753,7 +3855,7 @@
 "in_details": false
 },
 {
-"seq": 140,
+"seq": 142,
 "section": "context",
 "kind": "p",
 "runs": [
@@ -3796,7 +3898,7 @@
 "in_details": false
 },
 {
-"seq": 141,
+"seq": 143,
 "section": "context",
 "kind": "p",
 "runs": [
@@ -3808,7 +3910,7 @@
 "in_details": false
 },
 {
-"seq": 142,
+"seq": 144,
 "section": "context",
 "kind": "li",
 "runs": [
@@ -3827,7 +3929,7 @@
 "in_details": false
 },
 {
-"seq": 143,
+"seq": 145,
 "section": "context",
 "kind": "li",
 "runs": [
@@ -3846,7 +3948,7 @@
 "in_details": false
 },
 {
-"seq": 144,
+"seq": 146,
 "section": "context",
 "kind": "li",
 "runs": [
@@ -3865,7 +3967,7 @@
 "in_details": false
 },
 {
-"seq": 145,
+"seq": 147,
 "section": "context",
 "kind": "li",
 "runs": [
@@ -3891,7 +3993,7 @@
 "in_details": false
 },
 {
-"seq": 146,
+"seq": 148,
 "section": "context",
 "kind": "p",
 "runs": [
@@ -3920,7 +4022,7 @@
 "in_details": false
 },
 {
-"seq": 147,
+"seq": 149,
 "section": "context",
 "kind": "p",
 "runs": [
@@ -3977,7 +4079,7 @@
 "in_details": false
 },
 {
-"seq": 148,
+"seq": 150,
 "section": "context",
 "kind": "p",
 "runs": [
@@ -4013,7 +4115,7 @@
 "in_details": false
 },
 {
-"seq": 149,
+"seq": 151,
 "section": "context",
 "kind": "p",
 "in_details": false,
@@ -4024,18 +4126,18 @@
 ]
 },
 {
-"seq": 150,
+"seq": 152,
 "section": "context",
 "kind": "p",
 "in_details": false,
 "runs": [
 {
-"text": "December so far. US shares rose for a third day on 1 Dec, with the S&P 500 up 0.8% to 7,404.20, but Brent jumped 4.6% on Iran's threat to Gulf oil exports, and strong factory and job-openings figures pushed the 10-year yield back above 5% (5.05%) (Yahoo Finance, AP). On 2 Dec the S&P 500 was almost flat at 7,402.22 as NVIDIA fell on China questions, the yen weakened past 161 per dollar and Brent rose to about $95–96 on new tanker mine strikes (Reuters). On 3 Dec Huang told senators NVIDIA chips had been smuggled into China but denied deliberate diversion; US shares ended mixed with the S&P 500 near 7,400, bitcoin fell as much as 13% to a two-year low, jobless claims hit their lowest since 1969 and the yen recovered to about 160.5 after US–Japan talks (Yahoo Finance, Reuters, AP). On 4 Dec a report that OpenAI's revenue had stalled and news that NVIDIA would delay its quarterly filing sent NVIDIA down about 7.5%, Korea down 5% and the S&P 500 down 1.5% to 7,297.07, almost unchanged on the week; the US unexpectedly lost 6,000 jobs in November, but a quarter-point Fed hike on 9 Dec (US time) is still about 95% priced (AP, Yahoo Finance, GazeWire). Over the weekend a US F-16 went down near Hormuz (pilot rescued, cause under investigation), Iran said five tankers caught fire in the strait, and NVIDIA disclosed weaknesses in its internal controls in a late-filing notice (Al Jazeera, Anadolu, StockTitan). On 6 Dec, after more tanker attacks and a Houthi missile strike on a Saudi port, CIA Director Ratcliffe said the US blockade would cut off all Iranian oil revenue by year-end (The New Arab, Iran International). On 7 Dec NVIDIA fell about 6–7% before its delayed filing deadline and Tesla about 11% after merger talks with SpaceX ended; the S&P 500 lost 1.0% to 7,222.53, about 7.6% below its record, and Taiwan fell 4.1% on a US probe into AI server shipments to China, while Iran's foreign minister said Hormuz could reopen within two days if the US meets Tehran's demands (ChainCatcher, Reuters, Tehran Times). On 8 Dec US shares bounced before the Fed, with the S&P 500 up 0.5% to 7,257.08 as Microsoft led big tech higher and NVIDIA steadied; Australia's central bank held at 4.85%, Brent dipped below $90 intraday and the US added sanctions on Iran (Reuters, Outlook India). On 9 Dec the Fed raised rates to 4.00–4.25% and signalled two more hikes in 2027; the S&P 500 fell about 0.9% after the decision but ended flat at 7,257.45, while Tokyo Electron's 9% drop led Asian chip stocks lower and the yen weakened to about 161.3 per dollar (iux24, Reuters, Bloomberg). On 10 Dec November inflation held at 3.7%, NVIDIA hit a 2026 low after its filing warned of possible fines, and a developer paused an Anthropic-linked data centre for lack of funding; the S&P 500 fell 2.91% to about 7,046, about 9.9% below its record, its worst day since 20 Nov, while Broadcom rose on strong AI chip sales (TipRanks, IBTimes, AP). On 11 Dec Korea and Taiwan fell more than 5% and the Nikkei 3.8% after Thursday's US slide, but Wall Street steadied: the S&P 500 rose 0.27% to 7,065.27, down about 3.2% on the week, as chip stocks bounced. Brent fell about 6% to $84.77, its lowest since August, after the US House voted to curb the Iran war and Gadi Eisenkot replaced Netanyahu as Israel's prime minister (Reuters, Thursday Times, GlobalEye24). Over the weekend of 12–13 Dec President Trump signed a stopgap funding the government to 19 March, a tanker was struck by an unknown projectile near Oman's Khasab, and Iran said ships calling at Israeli ports from 1 Jan will be barred from Hormuz for 24 months (Yahoo News, Al Arabiya, HNGN). On 13 Dec Iran's Guards said five more tankers hit mines in the strait, which US Central Command denied, and Xi left for the G20 in Miami (Reuters, Wisevoter). On 14 Dec the S&P 500 fell 1.15% to 6,984.58, about 10.7% below its record and back in a correction, as NVIDIA fell 3%; after the close Oracle beat sales forecasts but reported free cash flow of −$24.4bn for the quarter. Japan's Tankan showed big manufacturers' mood at +27, the highest since 1991, but the yen stayed near 161–162 per dollar, and Brent settled flat at $84.78 (JBizNews, StockTitan, TipRanks, StockNow). On 15 Dec the S&P 500 fell 1.30% to 6,893.46, about 11.8% below its record and its lowest close of this sell-off, and the Dow gave up its gain for 2026. NVIDIA fell 3.6% to its lowest since May 2025, the day Reuters reported it had halted some chip shipments to China, while Oracle rose 9.9%. Core producer prices rose 0.4% in November, twice the forecast, yet the 10-year yield eased to about 4.84%. Korea and Taiwan fell about 2.4–2.5%, the dollar touched 162.02 yen and Brent fell to $83.17, a four-month low (JBizNews, Reuters, Premarket Daily, Trading Economics, FXStreet, Rigzone). On 16 Dec the S&P 500 rose 1.17% to about 6,974, about 10.8% below its record, in its first broad gain in nearly two weeks; Micron rose more than 8% on an $8.5bn Apple deal and NVIDIA 3.4% after Beijing said President Trump is willing to export more chips to China. Brent rebounded 3.6% to $86.18 after more tanker attacks, firm core retail sales lifted the 10-year yield to about 4.89%, the dollar reached about 162.2 yen and gold fell to about $3,640 (ChainCatcher, Yahoo Finance, Rigzone, FinancialMarkets.com, FinScans, USAGOLD). On 17 Dec the S&P 500 jumped 3.2% to about 7,197, about 8.0% below its record and its best day since 23 Nov, as NVIDIA rose about 12% on reports that Anthropic may borrow $17bn to buy its chips; Micron then reported record sales, but its shares fell about 5% in early after-hours trading. The ECB raised its rate to 2.75%, the Bank of England held at 4% by 5–4, the 10-year yield rose to about 4.99% and Brent rose 4% to $89.66 after more tanker attacks (JBizNews, FXStreet, Reuters, Newsquawk). On 18 Dec the Bank of Japan raised its rate to 1.5%, the highest since 1995, but the yen ended near 161.6 per dollar; the S&P 500 rose 1.46% to 7,301.33, about 6.6% below its record, for its first weekly gain in three weeks, while Micron fell 6.2% on a cautious outlook and Brent held near $90 (TradersAgency, Reuters, AP). Over the weekend Iran's Guards said four more tankers caught fire and Iran halted traffic in the strait overnight, citing storms, while President Trump told South Korea US troops could leave without a trade deal (US News America, TASS, Al Jazeera). On 20 Dec no new attacks were confirmed, Rubio said Hormuz shipping was back to about 80% of its previous level, and the Financial Times reported that OpenAI's lenders are tightening terms (Gulf News, Reuters). On 21 Dec the S&P 500 rose 0.7% to about 7,350, about 6.0% below its record, for a fourth straight gain, while chip-equipment makers fell before a House vote on tighter chip curbs on China and Anthropic lost 5.6% on its Nasdaq 100 debut; two more ships were hit in Hormuz, Brent settled at $90.61 and the 10-year yield closed back above 5% (AP, Benzinga, gCaptain, Reuters). On 22 Dec the S&P 500 fell 0.4% to 7,318.07, about 6.4% below its record, ending a four-day run as NVIDIA fell 4.6% after S&P Global cut its credit rating and Congress sent chip curbs on China to President Trump; Brent jumped 3.6% to $93.90 as attacks spread to Iraq and Saudi Arabia (AP, StockAnalysis, GlobalEye24). On 23 Dec the S&P 500 rose 0.8% to 7,378.44, about 5.6% below its record, as NVIDIA rebounded 4.4% and Anthropic 10.9%; core PCE inflation rose to 3.4%, a three-year high, President Trump said he has no immediate plan for Iran strikes, and Brent fell 3.5% to $90.65 (Yahoo Finance, StockTitan, Al Jazeera, GlobalEye24). On 24 Dec, in a shortened session, the S&P 500 rose 0.7% to 7,430.93, about 5.0% below its record and its highest close since 13 Nov, after the US and China extended their trade truce to 10 July 2027; it gained 1.8% on the week, while two more tankers were hit off Oman and Brent held near $90 (GSM Global News, AP, TipRanks). On 25 Dec US and European markets were shut; Tokyo's Nikkei fell 0.6% as chip stocks slid after President Trump said he will sign the China chip bill, Tokyo core inflation rose to 3.1% and Japan approved a record ¥151.66 trillion budget (mlq.ai, PBS, FinancialMarkets.com, Xinhua). Over the weekend of 26–27 Dec China's commerce ministry warned that the chip bill would cause severe disruption to supply chains, Iran's foreign minister said there are no serious ceasefire talks with the US, and Iran's Guards claimed four more tankers hit mines (Axios, Middle East Eye, straits.live). On 27 Dec a tanker was hit by a projectile about 69 nautical miles north-east of Saudi Arabia's Jubail, Iran claimed two more tankers hit mines, and China closed two probes into US trade practices without publishing findings (TASS, Al Jazeera, Storm Media). On 28 Dec the US struck a military site and a naval shipyard in Havana and Cuba cut its remaining ties with the US, while President Trump said he would let the China chip bill become law without signing it. The S&P 500 fell 0.28% to 7,409.96, about 5.2% below its record, the dollar rose to about 162.8 yen and gold fell about 1.2% (Business Upturn, AP, Euronews)."
+"text": "December so far. US shares rose for a third day on 1 Dec, with the S&P 500 up 0.8% to 7,404.20, but Brent jumped 4.6% on Iran's threat to Gulf oil exports, and strong factory and job-openings figures pushed the 10-year yield back above 5% (5.05%) (Yahoo Finance, AP). On 2 Dec the S&P 500 was almost flat at 7,402.22 as NVIDIA fell on China questions, the yen weakened past 161 per dollar and Brent rose to about $95–96 on new tanker mine strikes (Reuters). On 3 Dec Huang told senators NVIDIA chips had been smuggled into China but denied deliberate diversion; US shares ended mixed with the S&P 500 near 7,400, bitcoin fell as much as 13% to a two-year low, jobless claims hit their lowest since 1969 and the yen recovered to about 160.5 after US–Japan talks (Yahoo Finance, Reuters, AP). On 4 Dec a report that OpenAI's revenue had stalled and news that NVIDIA would delay its quarterly filing sent NVIDIA down about 7.5%, Korea down 5% and the S&P 500 down 1.5% to 7,297.07, almost unchanged on the week; the US unexpectedly lost 6,000 jobs in November, but a quarter-point Fed hike on 9 Dec (US time) is still about 95% priced (AP, Yahoo Finance, GazeWire). Over the weekend a US F-16 went down near Hormuz (pilot rescued, cause under investigation), Iran said five tankers caught fire in the strait, and NVIDIA disclosed weaknesses in its internal controls in a late-filing notice (Al Jazeera, Anadolu, StockTitan). On 6 Dec, after more tanker attacks and a Houthi missile strike on a Saudi port, CIA Director Ratcliffe said the US blockade would cut off all Iranian oil revenue by year-end (The New Arab, Iran International). On 7 Dec NVIDIA fell about 6–7% before its delayed filing deadline and Tesla about 11% after merger talks with SpaceX ended; the S&P 500 lost 1.0% to 7,222.53, about 7.6% below its record, and Taiwan fell 4.1% on a US probe into AI server shipments to China, while Iran's foreign minister said Hormuz could reopen within two days if the US meets Tehran's demands (ChainCatcher, Reuters, Tehran Times). On 8 Dec US shares bounced before the Fed, with the S&P 500 up 0.5% to 7,257.08 as Microsoft led big tech higher and NVIDIA steadied; Australia's central bank held at 4.85%, Brent dipped below $90 intraday and the US added sanctions on Iran (Reuters, Outlook India). On 9 Dec the Fed raised rates to 4.00–4.25% and signalled two more hikes in 2027; the S&P 500 fell about 0.9% after the decision but ended flat at 7,257.45, while Tokyo Electron's 9% drop led Asian chip stocks lower and the yen weakened to about 161.3 per dollar (iux24, Reuters, Bloomberg). On 10 Dec November inflation held at 3.7%, NVIDIA hit a 2026 low after its filing warned of possible fines, and a developer paused an Anthropic-linked data centre for lack of funding; the S&P 500 fell 2.91% to about 7,046, about 9.9% below its record, its worst day since 20 Nov, while Broadcom rose on strong AI chip sales (TipRanks, IBTimes, AP). On 11 Dec Korea and Taiwan fell more than 5% and the Nikkei 3.8% after Thursday's US slide, but Wall Street steadied: the S&P 500 rose 0.27% to 7,065.27, down about 3.2% on the week, as chip stocks bounced. Brent fell about 6% to $84.77, its lowest since August, after the US House voted to curb the Iran war and Gadi Eisenkot replaced Netanyahu as Israel's prime minister (Reuters, Thursday Times, GlobalEye24). Over the weekend of 12–13 Dec President Trump signed a stopgap funding the government to 19 March, a tanker was struck by an unknown projectile near Oman's Khasab, and Iran said ships calling at Israeli ports from 1 Jan will be barred from Hormuz for 24 months (Yahoo News, Al Arabiya, HNGN). On 13 Dec Iran's Guards said five more tankers hit mines in the strait, which US Central Command denied, and Xi left for the G20 in Miami (Reuters, Wisevoter). On 14 Dec the S&P 500 fell 1.15% to 6,984.58, about 10.7% below its record and back in a correction, as NVIDIA fell 3%; after the close Oracle beat sales forecasts but reported free cash flow of −$24.4bn for the quarter. Japan's Tankan showed big manufacturers' mood at +27, the highest since 1991, but the yen stayed near 161–162 per dollar, and Brent settled flat at $84.78 (JBizNews, StockTitan, TipRanks, StockNow). On 15 Dec the S&P 500 fell 1.30% to 6,893.46, about 11.8% below its record and its lowest close of this sell-off, and the Dow gave up its gain for 2026. NVIDIA fell 3.6% to its lowest since May 2025, the day Reuters reported it had halted some chip shipments to China, while Oracle rose 9.9%. Core producer prices rose 0.4% in November, twice the forecast, yet the 10-year yield eased to about 4.84%. Korea and Taiwan fell about 2.4–2.5%, the dollar touched 162.02 yen and Brent fell to $83.17, a four-month low (JBizNews, Reuters, Premarket Daily, Trading Economics, FXStreet, Rigzone). On 16 Dec the S&P 500 rose 1.17% to about 6,974, about 10.8% below its record, in its first broad gain in nearly two weeks; Micron rose more than 8% on an $8.5bn Apple deal and NVIDIA 3.4% after Beijing said President Trump is willing to export more chips to China. Brent rebounded 3.6% to $86.18 after more tanker attacks, firm core retail sales lifted the 10-year yield to about 4.89%, the dollar reached about 162.2 yen and gold fell to about $3,640 (ChainCatcher, Yahoo Finance, Rigzone, FinancialMarkets.com, FinScans, USAGOLD). On 17 Dec the S&P 500 jumped 3.2% to about 7,197, about 8.0% below its record and its best day since 23 Nov, as NVIDIA rose about 12% on reports that Anthropic may borrow $17bn to buy its chips; Micron then reported record sales, but its shares fell about 5% in early after-hours trading. The ECB raised its rate to 2.75%, the Bank of England held at 4% by 5–4, the 10-year yield rose to about 4.99% and Brent rose 4% to $89.66 after more tanker attacks (JBizNews, FXStreet, Reuters, Newsquawk). On 18 Dec the Bank of Japan raised its rate to 1.5%, the highest since 1995, but the yen ended near 161.6 per dollar; the S&P 500 rose 1.46% to 7,301.33, about 6.6% below its record, for its first weekly gain in three weeks, while Micron fell 6.2% on a cautious outlook and Brent held near $90 (TradersAgency, Reuters, AP). Over the weekend Iran's Guards said four more tankers caught fire and Iran halted traffic in the strait overnight, citing storms, while President Trump told South Korea US troops could leave without a trade deal (US News America, TASS, Al Jazeera). On 20 Dec no new attacks were confirmed, Rubio said Hormuz shipping was back to about 80% of its previous level, and the Financial Times reported that OpenAI's lenders are tightening terms (Gulf News, Reuters). On 21 Dec the S&P 500 rose 0.7% to about 7,350, about 6.0% below its record, for a fourth straight gain, while chip-equipment makers fell before a House vote on tighter chip curbs on China and Anthropic lost 5.6% on its Nasdaq 100 debut; two more ships were hit in Hormuz, Brent settled at $90.61 and the 10-year yield closed back above 5% (AP, Benzinga, gCaptain, Reuters). On 22 Dec the S&P 500 fell 0.4% to 7,318.07, about 6.4% below its record, ending a four-day run as NVIDIA fell 4.6% after S&P Global cut its credit rating and Congress sent chip curbs on China to President Trump; Brent jumped 3.6% to $93.90 as attacks spread to Iraq and Saudi Arabia (AP, StockAnalysis, GlobalEye24). On 23 Dec the S&P 500 rose 0.8% to 7,378.44, about 5.6% below its record, as NVIDIA rebounded 4.4% and Anthropic 10.9%; core PCE inflation rose to 3.4%, a three-year high, President Trump said he has no immediate plan for Iran strikes, and Brent fell 3.5% to $90.65 (Yahoo Finance, StockTitan, Al Jazeera, GlobalEye24). On 24 Dec, in a shortened session, the S&P 500 rose 0.7% to 7,430.93, about 5.0% below its record and its highest close since 13 Nov, after the US and China extended their trade truce to 10 July 2027; it gained 1.8% on the week, while two more tankers were hit off Oman and Brent held near $90 (GSM Global News, AP, TipRanks). On 25 Dec US and European markets were shut; Tokyo's Nikkei fell 0.6% as chip stocks slid after President Trump said he will sign the China chip bill, Tokyo core inflation rose to 3.1% and Japan approved a record ¥151.66 trillion budget (mlq.ai, PBS, FinancialMarkets.com, Xinhua). Over the weekend of 26–27 Dec China's commerce ministry warned that the chip bill would cause severe disruption to supply chains, Iran's foreign minister said there are no serious ceasefire talks with the US, and Iran's Guards claimed four more tankers hit mines (Axios, Middle East Eye, straits.live). On 27 Dec a tanker was hit by a projectile about 69 nautical miles north-east of Saudi Arabia's Jubail, Iran claimed two more tankers hit mines, and China closed two probes into US trade practices without publishing findings (TASS, Al Jazeera, Storm Media). On 28 Dec the US struck a military site and a naval shipyard in Havana and Cuba cut its remaining ties with the US, while President Trump said he would let the China chip bill become law without signing it. The S&P 500 fell 0.16% to 7,418.97, about 5.1% below its record, the dollar rose to about 162.8 yen and gold fell about 1.2% (Business Upturn, AP, Euronews). On 29 Dec a $44bn 7-year note sale drew the weakest demand since 2021 and the 10-year yield touched about 5.10%; chip stocks fell before the China chip law takes effect and Alphabet slipped after a hack of its AI code, leaving the S&P 500 about 0.4% lower near the close at roughly 7,391, about 5.5% below its record. Iran rejected US talks unless sanctions and the blockade end, and Brent held near $90 (ZeroHedge, Business Upturn, Reuters, Quartz)."
 }
 ]
 },
 {
-"seq": 151,
+"seq": 153,
 "section": "context",
 "kind": "note",
 "runs": [
@@ -4046,7 +4148,7 @@
 "in_details": false
 },
 {
-"seq": 152,
+"seq": 154,
 "section": "funds",
 "kind": "eyebrow",
 "runs": [
@@ -4057,7 +4159,7 @@
 "in_details": false
 },
 {
-"seq": 153,
+"seq": 155,
 "section": "funds",
 "kind": "h2",
 "runs": [
@@ -4068,7 +4170,7 @@
 "in_details": false
 },
 {
-"seq": 154,
+"seq": 156,
 "section": "dipbuy",
 "kind": "eyebrow",
 "runs": [
@@ -4079,7 +4181,7 @@
 "in_details": false
 },
 {
-"seq": 155,
+"seq": 157,
 "section": "dipbuy",
 "kind": "h2",
 "runs": [
@@ -4090,18 +4192,18 @@
 "in_details": false
 },
 {
-"seq": 156,
+"seq": 158,
 "section": "dipbuy",
 "kind": "p",
 "runs": [
 {
-"text": "A guide to which of the 28 funds tend to be worth adding as a sell-off deepens, using the S&P 500's fall from its 7,819 record (6 Oct 2026) as the trigger, because it is the market's main gauge. The idea is to add the steadier, low-AI funds first and the high-growth, AI-heavy funds only once they are much cheaper. Purchases are funded mainly from cash and from bonds that have risen. Where we are now: On Monday 28 Dec the S&P 500 fell 0.28% to 7,409.96, about 5.2% below its record, after US strikes on Cuba and news that the China chip law will take effect. That is just below the −5% level (~7,430), first crossed on 5 Nov, so the −5% row applies again. The index is still about 7.5% above its lowest close of this sell-off (6,893.46) on 15 Dec. The −10% level (~7,040) is about 5.0% lower and the −20% level (~6,255) about 15.6% lower."
+"text": "A guide to which of the 28 funds tend to be worth adding as a sell-off deepens, using the S&P 500's fall from its 7,819 record (6 Oct 2026) as the trigger, because it is the market's main gauge. The idea is to add the steadier, low-AI funds first and the high-growth, AI-heavy funds only once they are much cheaper. Purchases are funded mainly from cash and from bonds that have risen. Where we are now: On Tuesday 29 Dec the S&P 500 was about 0.4% lower near the close at roughly 7,391, about 5.5% below its record, as chip stocks fell and Treasury yields rose (Monday's close was 7,418.97, about 5.1% below). That is below the −5% level (~7,430), first crossed on 5 Nov, so the −5% row applies. The index is still about 7.2% above its lowest close of this sell-off (6,893.46) on 15 Dec. The −10% level (~7,040) is about 4.8% lower and the −20% level (~6,255) about 15.4% lower."
 }
 ],
 "in_details": false
 },
 {
-"seq": 157,
+"seq": 159,
 "section": "dipbuy",
 "kind": "thead",
 "cells": [
@@ -4139,7 +4241,7 @@
 "in_details": false
 },
 {
-"seq": 158,
+"seq": 160,
 "section": "dipbuy",
 "kind": "tr",
 "cells": [
@@ -4200,7 +4302,7 @@
 "in_details": false
 },
 {
-"seq": 159,
+"seq": 161,
 "section": "dipbuy",
 "kind": "tr",
 "cells": [
@@ -4282,7 +4384,7 @@
 "in_details": false
 },
 {
-"seq": 160,
+"seq": 162,
 "section": "dipbuy",
 "kind": "tr",
 "cells": [
@@ -4364,7 +4466,7 @@
 "in_details": false
 },
 {
-"seq": 161,
+"seq": 163,
 "section": "dipbuy",
 "kind": "callout",
 "label": [
@@ -4381,7 +4483,7 @@
 "in_details": false
 },
 {
-"seq": 162,
+"seq": 164,
 "section": "dipbuy",
 "kind": "callout",
 "label": [
@@ -4398,7 +4500,7 @@
 "in_details": false
 },
 {
-"seq": 163,
+"seq": 165,
 "section": "dipbuy",
 "kind": "callout",
 "label": [
@@ -4422,7 +4524,7 @@
 "in_details": false
 },
 {
-"seq": 164,
+"seq": 166,
 "section": "dipbuy",
 "kind": "note",
 "runs": [
@@ -4433,7 +4535,7 @@
 "in_details": false
 },
 {
-"seq": 165,
+"seq": 167,
 "section": "menu",
 "kind": "eyebrow",
 "runs": [
@@ -4444,7 +4546,7 @@
 "in_details": false
 },
 {
-"seq": 166,
+"seq": 168,
 "section": "menu",
 "kind": "h2",
 "runs": [
@@ -4455,7 +4557,7 @@
 "in_details": false
 },
 {
-"seq": 167,
+"seq": 169,
 "section": "menu",
 "kind": "note",
 "runs": [
@@ -4466,7 +4568,7 @@
 "in_details": false
 },
 {
-"seq": 168,
+"seq": 170,
 "section": "notes",
 "kind": "eyebrow",
 "runs": [
@@ -4477,7 +4579,7 @@
 "in_details": false
 },
 {
-"seq": 169,
+"seq": 171,
 "section": "notes",
 "kind": "h2",
 "runs": [
@@ -4488,7 +4590,7 @@
 "in_details": false
 },
 {
-"seq": 170,
+"seq": 172,
 "section": "notes",
 "kind": "li",
 "runs": [
@@ -4504,7 +4606,7 @@
 "in_details": false
 },
 {
-"seq": 171,
+"seq": 173,
 "section": "notes",
 "kind": "li",
 "runs": [
@@ -4520,7 +4622,7 @@
 "in_details": false
 },
 {
-"seq": 172,
+"seq": 174,
 "section": "notes",
 "kind": "li",
 "runs": [
@@ -4536,7 +4638,7 @@
 "in_details": false
 },
 {
-"seq": 173,
+"seq": 175,
 "section": "notes",
 "kind": "li",
 "runs": [
@@ -4552,7 +4654,7 @@
 "in_details": false
 },
 {
-"seq": 174,
+"seq": 176,
 "section": "notes",
 "kind": "li",
 "runs": [
@@ -4575,7 +4677,7 @@
 "in_details": false
 },
 {
-"seq": 175,
+"seq": 177,
 "section": "notes",
 "kind": "li",
 "runs": [
@@ -4598,7 +4700,7 @@
 "in_details": false
 },
 {
-"seq": 176,
+"seq": 178,
 "section": "notes",
 "kind": "li",
 "runs": [
@@ -4610,7 +4712,7 @@
 "in_details": false
 },
 {
-"seq": 177,
+"seq": 179,
 "section": "notes",
 "kind": "h3",
 "runs": [
@@ -4621,7 +4723,7 @@
 "in_details": false
 },
 {
-"seq": 178,
+"seq": 180,
 "section": "footer",
 "kind": "p",
 "runs": [
@@ -4631,7 +4733,7 @@
 ]
 },
 {
-"seq": 179,
+"seq": 181,
 "section": "funds",
 "kind": "group",
 "group": "equity",
@@ -4647,7 +4749,7 @@
 ]
 },
 {
-"seq": 180,
+"seq": 182,
 "section": "funds",
 "kind": "group",
 "group": "bond",
@@ -4663,7 +4765,7 @@
 ]
 },
 {
-"seq": 181,
+"seq": 183,
 "section": "funds",
 "kind": "group",
 "group": "cash",
@@ -4679,7 +4781,7 @@
 ]
 },
 {
-"seq": 182,
+"seq": 184,
 "section": "funds",
 "kind": "group",
 "group": "alt",
@@ -4695,7 +4797,7 @@
 ]
 },
 {
-"seq": 183,
+"seq": 185,
 "section": "scenario_chart",
 "kind": "h3",
 "runs": [
@@ -4705,7 +4807,7 @@
 ]
 },
 {
-"seq": 184,
+"seq": 186,
 "section": "scenario_chart",
 "kind": "note",
 "runs": [
